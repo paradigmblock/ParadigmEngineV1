@@ -1,1 +1,1 @@
-/usr/bin/c++ -pthread CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o -o PARADIGM_ENGINE  internal/libparadigm_physics.a internal/liblinear_algebra.a external/SDL3/libSDL3.a -lm 
+/usr/bin/c++ -pthread CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_control_system.cpp.o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o -o PARADIGM_ENGINE  internal/liblinear_algebra.a external/SDL3/libSDL3.a -lm 

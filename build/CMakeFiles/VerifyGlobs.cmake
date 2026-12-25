@@ -1439,3 +1439,15 @@ if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")
   file(TOUCH_NOCREATE "/home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles/cmake.verify_globs")
 endif()
+
+# ENGINE_SOURCES at CMakeLists.txt:35 (file)
+file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/tyler/projects/ParadigmBlockEngine/src/*.cpp")
+set(OLD_GLOB
+  "/home/tyler/projects/ParadigmBlockEngine/src/main.cpp"
+  "/home/tyler/projects/ParadigmBlockEngine/src/systems/character_control_system/character_control_system.cpp"
+  "/home/tyler/projects/ParadigmBlockEngine/src/systems/physics_system/physics_system.cpp"
+  )
+if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
+  message("-- GLOB mismatch!")
+  file(TOUCH_NOCREATE "/home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles/cmake.verify_globs")
+endif()

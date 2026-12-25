@@ -1,4 +1,3 @@
-/home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles/paradigm_physics.dir
 /home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles/linear_algebra.dir
 /home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles/PARADIGM_ENGINE.dir
 /home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles/edit_cache.dir

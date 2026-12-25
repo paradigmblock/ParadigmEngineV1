@@ -9,6 +9,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/tyler/projects/ParadigmBlockEngine/src/main.cpp" "CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o" "gcc" "CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o.d"
+  "/home/tyler/projects/ParadigmBlockEngine/src/systems/character_control_system/character_control_system.cpp" "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_control_system.cpp.o" "gcc" "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_control_system.cpp.o.d"
+  "/home/tyler/projects/ParadigmBlockEngine/src/systems/physics_system/physics_system.cpp" "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o" "gcc" "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

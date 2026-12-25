@@ -118,19 +118,6 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named paradigm_physics
-
-# Build rule for target.
-paradigm_physics: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 paradigm_physics
-.PHONY : paradigm_physics
-
-# fast build rule for target.
-paradigm_physics/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/paradigm_physics.dir/build.make CMakeFiles/paradigm_physics.dir/build
-.PHONY : paradigm_physics/fast
-
-#=============================================================================
 # Target rules for targets named linear_algebra
 
 # Build rule for target.
@@ -206,30 +193,6 @@ internal/linear_algebra/src/linear_algebra.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/linear_algebra.dir/build.make CMakeFiles/linear_algebra.dir/internal/linear_algebra/src/linear_algebra.cpp.s
 .PHONY : internal/linear_algebra/src/linear_algebra.cpp.s
 
-internal/paradigm_physics/src/paradigm_physics.o: internal/paradigm_physics/src/paradigm_physics.cpp.o
-.PHONY : internal/paradigm_physics/src/paradigm_physics.o
-
-# target to build an object file
-internal/paradigm_physics/src/paradigm_physics.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/paradigm_physics.dir/build.make CMakeFiles/paradigm_physics.dir/internal/paradigm_physics/src/paradigm_physics.cpp.o
-.PHONY : internal/paradigm_physics/src/paradigm_physics.cpp.o
-
-internal/paradigm_physics/src/paradigm_physics.i: internal/paradigm_physics/src/paradigm_physics.cpp.i
-.PHONY : internal/paradigm_physics/src/paradigm_physics.i
-
-# target to preprocess a source file
-internal/paradigm_physics/src/paradigm_physics.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/paradigm_physics.dir/build.make CMakeFiles/paradigm_physics.dir/internal/paradigm_physics/src/paradigm_physics.cpp.i
-.PHONY : internal/paradigm_physics/src/paradigm_physics.cpp.i
-
-internal/paradigm_physics/src/paradigm_physics.s: internal/paradigm_physics/src/paradigm_physics.cpp.s
-.PHONY : internal/paradigm_physics/src/paradigm_physics.s
-
-# target to generate assembly for a file
-internal/paradigm_physics/src/paradigm_physics.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/paradigm_physics.dir/build.make CMakeFiles/paradigm_physics.dir/internal/paradigm_physics/src/paradigm_physics.cpp.s
-.PHONY : internal/paradigm_physics/src/paradigm_physics.cpp.s
-
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -254,6 +217,54 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/systems/character_control_system/character_control_system.o: src/systems/character_control_system/character_control_system.cpp.o
+.PHONY : src/systems/character_control_system/character_control_system.o
+
+# target to build an object file
+src/systems/character_control_system/character_control_system.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_control_system.cpp.o
+.PHONY : src/systems/character_control_system/character_control_system.cpp.o
+
+src/systems/character_control_system/character_control_system.i: src/systems/character_control_system/character_control_system.cpp.i
+.PHONY : src/systems/character_control_system/character_control_system.i
+
+# target to preprocess a source file
+src/systems/character_control_system/character_control_system.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_control_system.cpp.i
+.PHONY : src/systems/character_control_system/character_control_system.cpp.i
+
+src/systems/character_control_system/character_control_system.s: src/systems/character_control_system/character_control_system.cpp.s
+.PHONY : src/systems/character_control_system/character_control_system.s
+
+# target to generate assembly for a file
+src/systems/character_control_system/character_control_system.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_control_system.cpp.s
+.PHONY : src/systems/character_control_system/character_control_system.cpp.s
+
+src/systems/physics_system/physics_system.o: src/systems/physics_system/physics_system.cpp.o
+.PHONY : src/systems/physics_system/physics_system.o
+
+# target to build an object file
+src/systems/physics_system/physics_system.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o
+.PHONY : src/systems/physics_system/physics_system.cpp.o
+
+src/systems/physics_system/physics_system.i: src/systems/physics_system/physics_system.cpp.i
+.PHONY : src/systems/physics_system/physics_system.i
+
+# target to preprocess a source file
+src/systems/physics_system/physics_system.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.i
+.PHONY : src/systems/physics_system/physics_system.cpp.i
+
+src/systems/physics_system/physics_system.s: src/systems/physics_system/physics_system.cpp.s
+.PHONY : src/systems/physics_system/physics_system.s
+
+# target to generate assembly for a file
+src/systems/physics_system/physics_system.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.s
+.PHONY : src/systems/physics_system/physics_system.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -266,16 +277,18 @@ help:
 	@echo "... SDL3-static"
 	@echo "... SDL3_test"
 	@echo "... linear_algebra"
-	@echo "... paradigm_physics"
 	@echo "... internal/linear_algebra/src/linear_algebra.o"
 	@echo "... internal/linear_algebra/src/linear_algebra.i"
 	@echo "... internal/linear_algebra/src/linear_algebra.s"
-	@echo "... internal/paradigm_physics/src/paradigm_physics.o"
-	@echo "... internal/paradigm_physics/src/paradigm_physics.i"
-	@echo "... internal/paradigm_physics/src/paradigm_physics.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/systems/character_control_system/character_control_system.o"
+	@echo "... src/systems/character_control_system/character_control_system.i"
+	@echo "... src/systems/character_control_system/character_control_system.s"
+	@echo "... src/systems/physics_system/physics_system.o"
+	@echo "... src/systems/physics_system/physics_system.i"
+	@echo "... src/systems/physics_system/physics_system.s"
 .PHONY : help
 
 
