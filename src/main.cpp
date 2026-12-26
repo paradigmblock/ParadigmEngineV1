@@ -8,6 +8,7 @@
 #include <glm/gtc/quaternion.hpp>
 
 #include "./systems/character_control_system/character_control_system.hpp"
+#include "./systems/physics_system/physics_system.hpp"
 
 
 int main(int argc, char **argv)
@@ -43,6 +44,18 @@ int main(int argc, char **argv)
 
 	Uint64 lastTime = SDL_GetTicksNS();
 
+
+	entt::entity player = registry.create();
+
+	registry.emplace<PhysicsSystem::TransformComponent>(
+		player,
+		glm::vec3{0.0f, 0.0f, 0.0f},
+		glm::quat{0.0f, 0.0f, 0.0f, 0.0f},
+		glm::vec3{0.0f, 0.0f, 0.0f},
+		glm::vec3{0.0f, -9.81f, 0.0f}
+	);
+
+
 	while(running) //main game loop
 	{
 		while(SDL_PollEvent(&event))
@@ -58,6 +71,7 @@ int main(int argc, char **argv)
 		float delta_seconds = (float)(currentTime - lastTime) / (double)SDL_NS_PER_SECOND;
 		
 		CharacterControlSystem::Update(registry, delta_seconds);
+		PhysicsSystem::Update(registry, delta_seconds);
 
 		SDL_Delay(1000 / 60);
 	}
