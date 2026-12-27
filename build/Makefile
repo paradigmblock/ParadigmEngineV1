@@ -217,30 +217,6 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
-src/systems/humanoid_system/humanoid_system.o: src/systems/humanoid_system/humanoid_system.cpp.o
-.PHONY : src/systems/humanoid_system/humanoid_system.o
-
-# target to build an object file
-src/systems/humanoid_system/humanoid_system.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/humanoid_system/humanoid_system.cpp.o
-.PHONY : src/systems/humanoid_system/humanoid_system.cpp.o
-
-src/systems/humanoid_system/humanoid_system.i: src/systems/humanoid_system/humanoid_system.cpp.i
-.PHONY : src/systems/humanoid_system/humanoid_system.i
-
-# target to preprocess a source file
-src/systems/humanoid_system/humanoid_system.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/humanoid_system/humanoid_system.cpp.i
-.PHONY : src/systems/humanoid_system/humanoid_system.cpp.i
-
-src/systems/humanoid_system/humanoid_system.s: src/systems/humanoid_system/humanoid_system.cpp.s
-.PHONY : src/systems/humanoid_system/humanoid_system.s
-
-# target to generate assembly for a file
-src/systems/humanoid_system/humanoid_system.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/humanoid_system/humanoid_system.cpp.s
-.PHONY : src/systems/humanoid_system/humanoid_system.cpp.s
-
 src/systems/input_system/input_system.o: src/systems/input_system/input_system.cpp.o
 .PHONY : src/systems/input_system/input_system.o
 
@@ -289,6 +265,30 @@ src/systems/physics_system/physics_system.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.s
 .PHONY : src/systems/physics_system/physics_system.cpp.s
 
+src/systems/platformer_character_system/platformer_character_system.o: src/systems/platformer_character_system/platformer_character_system.cpp.o
+.PHONY : src/systems/platformer_character_system/platformer_character_system.o
+
+# target to build an object file
+src/systems/platformer_character_system/platformer_character_system.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o
+.PHONY : src/systems/platformer_character_system/platformer_character_system.cpp.o
+
+src/systems/platformer_character_system/platformer_character_system.i: src/systems/platformer_character_system/platformer_character_system.cpp.i
+.PHONY : src/systems/platformer_character_system/platformer_character_system.i
+
+# target to preprocess a source file
+src/systems/platformer_character_system/platformer_character_system.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.i
+.PHONY : src/systems/platformer_character_system/platformer_character_system.cpp.i
+
+src/systems/platformer_character_system/platformer_character_system.s: src/systems/platformer_character_system/platformer_character_system.cpp.s
+.PHONY : src/systems/platformer_character_system/platformer_character_system.s
+
+# target to generate assembly for a file
+src/systems/platformer_character_system/platformer_character_system.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.s
+.PHONY : src/systems/platformer_character_system/platformer_character_system.cpp.s
+
 src/systems/render_2d_system/render_2d_system.o: src/systems/render_2d_system/render_2d_system.cpp.o
 .PHONY : src/systems/render_2d_system/render_2d_system.o
 
@@ -331,15 +331,15 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
-	@echo "... src/systems/humanoid_system/humanoid_system.o"
-	@echo "... src/systems/humanoid_system/humanoid_system.i"
-	@echo "... src/systems/humanoid_system/humanoid_system.s"
 	@echo "... src/systems/input_system/input_system.o"
 	@echo "... src/systems/input_system/input_system.i"
 	@echo "... src/systems/input_system/input_system.s"
 	@echo "... src/systems/physics_system/physics_system.o"
 	@echo "... src/systems/physics_system/physics_system.i"
 	@echo "... src/systems/physics_system/physics_system.s"
+	@echo "... src/systems/platformer_character_system/platformer_character_system.o"
+	@echo "... src/systems/platformer_character_system/platformer_character_system.i"
+	@echo "... src/systems/platformer_character_system/platformer_character_system.s"
 	@echo "... src/systems/render_2d_system/render_2d_system.o"
 	@echo "... src/systems/render_2d_system/render_2d_system.i"
 	@echo "... src/systems/render_2d_system/render_2d_system.s"

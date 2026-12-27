@@ -9,6 +9,7 @@ void PhysicsSystem::Update(entt::registry& registry, float dt)
 	{
 		transform.velocity += transform.acceleration * dt;	
 		transform.position += transform.velocity * dt;
+		transform.acceleration = glm::vec3{0.0f, 0.0f, 0.0f};
 		//SDL_Log("Position: (%f, %f, %f)", transform.position.x, transform.position.y, transform.position.z);
 
 	}

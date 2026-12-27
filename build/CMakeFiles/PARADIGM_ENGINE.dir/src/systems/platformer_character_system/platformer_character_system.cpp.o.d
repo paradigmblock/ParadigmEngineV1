@@ -1,7 +1,7 @@
-CMakeFiles/PARADIGM_ENGINE.dir/src/systems/humanoid_system/humanoid_system.cpp.o: \
- /home/tyler/projects/ParadigmBlockEngine/src/systems/humanoid_system/humanoid_system.cpp \
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o: \
+ /home/tyler/projects/ParadigmBlockEngine/src/systems/platformer_character_system/platformer_character_system.cpp \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/src/systems/humanoid_system/./humanoid_system.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/src/systems/platformer_character_system/./platformer_character_system.hpp \
  /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/glm.hpp \
  /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/detail/_fixes.hpp \
  /usr/include/c++/13/cmath /usr/include/c++/13/bits/requires_hosted.h \
@@ -637,7 +637,9 @@ CMakeFiles/PARADIGM_ENGINE.dir/src/systems/humanoid_system/humanoid_system.cpp.o
  /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_tray.h \
  /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_version.h \
  /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_oldnames.h \
- /home/tyler/projects/ParadigmBlockEngine/src/systems/humanoid_system/./../physics_system/physics_system.hpp \
+ /usr/include/c++/13/iostream /usr/include/c++/13/istream \
+ /usr/include/c++/13/bits/istream.tcc \
+ /home/tyler/projects/ParadigmBlockEngine/src/systems/platformer_character_system/./../physics_system/physics_system.hpp \
  /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/quaternion.hpp \
  /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/constants.hpp \
  /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/../ext/scalar_constants.hpp \
@@ -676,4 +678,4 @@ CMakeFiles/PARADIGM_ENGINE.dir/src/systems/humanoid_system/humanoid_system.cpp.o
  /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/epsilon.hpp \
  /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../detail/setup.hpp \
  /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/epsilon.inl \
- /home/tyler/projects/ParadigmBlockEngine/src/systems/humanoid_system/./../input_system/input_system.hpp
+ /home/tyler/projects/ParadigmBlockEngine/src/systems/platformer_character_system/./../input_system/input_system.hpp

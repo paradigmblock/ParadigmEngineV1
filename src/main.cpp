@@ -1,14 +1,11 @@
 #include <iostream>
-#include <cstdio>
 #include <SDL3/SDL.h>
 #include <SDL3/SDL_main.h>
 #include <entt/entt.hpp>
-#include <linear_algebra.h>
 #include <glm/glm.hpp>
-#include <glm/gtc/quaternion.hpp>
 
 #include "./systems/input_system/input_system.hpp"
-#include "./systems/humanoid_system/humanoid_system.hpp"
+#include "./systems/platformer_character_system/platformer_character_system.hpp"
 #include "./systems/physics_system/physics_system.hpp"
 #include "./systems/render_2d_system/render_2d_system.hpp"
 
@@ -40,25 +37,29 @@ int main(int argc, char **argv)
 	}
 
 	bool running = true;
+	Uint64 lastTime = SDL_GetTicksNS();
+	
 	SDL_Event event;
 
 	entt::registry registry;
-
-	Uint64 lastTime = SDL_GetTicksNS();
 
 	entt::entity player = registry.create();
 
 	registry.emplace<PhysicsSystem::TransformComponent>(
 		player,
-		glm::vec3{100.0f, 100.0f, 0.0f},
-		glm::quat{1.0f, 0.0f, 0.0f, 0.0f},
-		glm::vec3{0.0f, 0.0f, 0.0f},
-		glm::vec3{0.0f, 0.0f, 0.0f}
+		glm::vec3{100.0f, 100.0f, 0.0f}, //position
+		glm::quat{1.0f, 0.0f, 0.0f, 0.0f}, //quaternion
+		glm::vec3{0.0f, 0.0f, 0.0f}, //acceleration
+		glm::vec3{0.0f, 0.0f, 0.0f} //velocity
 	);
 
-	registry.emplace<HumanoidSystem::ControlHumanoidComponent>(
+	registry.emplace<PlatformerCharacterSystem::ControlPlatformerCharacterComponent>(
 		player,
-		glm::vec3{2.0f, 0.0f, 0.0f}
+		glm::vec3{0.0f, 0.0f, 0.0f}, //wishDirection
+		64.0f*70.0f, //movementAcceleration
+		64.0f * 400.0f, //maxSpeed
+		64.0f * 1000.0f, //maxAcceleration
+		10.0f //coeffFriction
 	);
 
 	registry.emplace<Render2DSystem::DrawBoxComponent>(
@@ -78,7 +79,6 @@ int main(int argc, char **argv)
 				running = false;
 		}
 
-		
 		Uint64 currentTime = SDL_GetTicksNS();
 		float delta_seconds = (float)(currentTime - lastTime) / (double)SDL_NS_PER_SECOND;
 		lastTime = currentTime;
@@ -86,7 +86,7 @@ int main(int argc, char **argv)
 		SDL_SetRenderDrawColor(renderer, 20, 20, 25, 255);
 		SDL_RenderClear(renderer);
 		
-		HumanoidSystem::ControlHumanoids(registry, delta_seconds);
+		PlatformerCharacterSystem::ControlPlatformerCharacters(registry, delta_seconds);
 		PhysicsSystem::Update(registry, delta_seconds);
 		Render2DSystem::DrawBoxes(registry, renderer);
 		InputSystem::Update();
@@ -94,7 +94,6 @@ int main(int argc, char **argv)
 		SDL_Delay(1000 / 60);
 
 		SDL_RenderPresent(renderer);
-
 	}
 
 	SDL_DestroyWindow(window);
