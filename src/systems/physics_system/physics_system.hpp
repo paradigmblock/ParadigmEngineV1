@@ -1,5 +1,4 @@
-#ifndef PHYSICS_SYSTEM_HPP
-#define PHYSICS_SYSTEM_HPP
+#pragma once
 #include <entt/entt.hpp>
 #include <glm/glm.hpp>
 #include <glm/gtc/quaternion.hpp>
@@ -16,5 +15,3 @@ namespace PhysicsSystem
 
 	void Update(entt::registry& registry, float dt);
 }
-
-#endif //PHYSICS_SYSTEM_HPP

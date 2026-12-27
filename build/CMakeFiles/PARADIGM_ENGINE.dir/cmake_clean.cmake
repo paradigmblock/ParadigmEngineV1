@@ -1,10 +1,14 @@
 file(REMOVE_RECURSE
   "CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o"
   "CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o.d"
-  "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_control_system.cpp.o"
-  "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_control_system.cpp.o.d"
+  "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/humanoid_system/humanoid_system.cpp.o"
+  "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/humanoid_system/humanoid_system.cpp.o.d"
+  "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o"
+  "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o.d"
   "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o"
   "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o.d"
+  "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o"
+  "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o.d"
   "PARADIGM_ENGINE"
   "PARADIGM_ENGINE.pdb"
 )

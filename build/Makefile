@@ -217,29 +217,53 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
-src/systems/character_control_system/character_control_system.o: src/systems/character_control_system/character_control_system.cpp.o
-.PHONY : src/systems/character_control_system/character_control_system.o
+src/systems/humanoid_system/humanoid_system.o: src/systems/humanoid_system/humanoid_system.cpp.o
+.PHONY : src/systems/humanoid_system/humanoid_system.o
 
 # target to build an object file
-src/systems/character_control_system/character_control_system.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_control_system.cpp.o
-.PHONY : src/systems/character_control_system/character_control_system.cpp.o
+src/systems/humanoid_system/humanoid_system.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/humanoid_system/humanoid_system.cpp.o
+.PHONY : src/systems/humanoid_system/humanoid_system.cpp.o
 
-src/systems/character_control_system/character_control_system.i: src/systems/character_control_system/character_control_system.cpp.i
-.PHONY : src/systems/character_control_system/character_control_system.i
+src/systems/humanoid_system/humanoid_system.i: src/systems/humanoid_system/humanoid_system.cpp.i
+.PHONY : src/systems/humanoid_system/humanoid_system.i
 
 # target to preprocess a source file
-src/systems/character_control_system/character_control_system.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_control_system.cpp.i
-.PHONY : src/systems/character_control_system/character_control_system.cpp.i
+src/systems/humanoid_system/humanoid_system.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/humanoid_system/humanoid_system.cpp.i
+.PHONY : src/systems/humanoid_system/humanoid_system.cpp.i
 
-src/systems/character_control_system/character_control_system.s: src/systems/character_control_system/character_control_system.cpp.s
-.PHONY : src/systems/character_control_system/character_control_system.s
+src/systems/humanoid_system/humanoid_system.s: src/systems/humanoid_system/humanoid_system.cpp.s
+.PHONY : src/systems/humanoid_system/humanoid_system.s
 
 # target to generate assembly for a file
-src/systems/character_control_system/character_control_system.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_control_system.cpp.s
-.PHONY : src/systems/character_control_system/character_control_system.cpp.s
+src/systems/humanoid_system/humanoid_system.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/humanoid_system/humanoid_system.cpp.s
+.PHONY : src/systems/humanoid_system/humanoid_system.cpp.s
+
+src/systems/input_system/input_system.o: src/systems/input_system/input_system.cpp.o
+.PHONY : src/systems/input_system/input_system.o
+
+# target to build an object file
+src/systems/input_system/input_system.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o
+.PHONY : src/systems/input_system/input_system.cpp.o
+
+src/systems/input_system/input_system.i: src/systems/input_system/input_system.cpp.i
+.PHONY : src/systems/input_system/input_system.i
+
+# target to preprocess a source file
+src/systems/input_system/input_system.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.i
+.PHONY : src/systems/input_system/input_system.cpp.i
+
+src/systems/input_system/input_system.s: src/systems/input_system/input_system.cpp.s
+.PHONY : src/systems/input_system/input_system.s
+
+# target to generate assembly for a file
+src/systems/input_system/input_system.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.s
+.PHONY : src/systems/input_system/input_system.cpp.s
 
 src/systems/physics_system/physics_system.o: src/systems/physics_system/physics_system.cpp.o
 .PHONY : src/systems/physics_system/physics_system.o
@@ -265,6 +289,30 @@ src/systems/physics_system/physics_system.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.s
 .PHONY : src/systems/physics_system/physics_system.cpp.s
 
+src/systems/render_2d_system/render_2d_system.o: src/systems/render_2d_system/render_2d_system.cpp.o
+.PHONY : src/systems/render_2d_system/render_2d_system.o
+
+# target to build an object file
+src/systems/render_2d_system/render_2d_system.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o
+.PHONY : src/systems/render_2d_system/render_2d_system.cpp.o
+
+src/systems/render_2d_system/render_2d_system.i: src/systems/render_2d_system/render_2d_system.cpp.i
+.PHONY : src/systems/render_2d_system/render_2d_system.i
+
+# target to preprocess a source file
+src/systems/render_2d_system/render_2d_system.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.i
+.PHONY : src/systems/render_2d_system/render_2d_system.cpp.i
+
+src/systems/render_2d_system/render_2d_system.s: src/systems/render_2d_system/render_2d_system.cpp.s
+.PHONY : src/systems/render_2d_system/render_2d_system.s
+
+# target to generate assembly for a file
+src/systems/render_2d_system/render_2d_system.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.s
+.PHONY : src/systems/render_2d_system/render_2d_system.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -283,12 +331,18 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
-	@echo "... src/systems/character_control_system/character_control_system.o"
-	@echo "... src/systems/character_control_system/character_control_system.i"
-	@echo "... src/systems/character_control_system/character_control_system.s"
+	@echo "... src/systems/humanoid_system/humanoid_system.o"
+	@echo "... src/systems/humanoid_system/humanoid_system.i"
+	@echo "... src/systems/humanoid_system/humanoid_system.s"
+	@echo "... src/systems/input_system/input_system.o"
+	@echo "... src/systems/input_system/input_system.i"
+	@echo "... src/systems/input_system/input_system.s"
 	@echo "... src/systems/physics_system/physics_system.o"
 	@echo "... src/systems/physics_system/physics_system.i"
 	@echo "... src/systems/physics_system/physics_system.s"
+	@echo "... src/systems/render_2d_system/render_2d_system.o"
+	@echo "... src/systems/render_2d_system/render_2d_system.i"
+	@echo "... src/systems/render_2d_system/render_2d_system.s"
 .PHONY : help
 
 

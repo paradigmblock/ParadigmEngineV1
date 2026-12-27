@@ -1,7 +1,7 @@
-CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_control_system.cpp.o: \
- /home/tyler/projects/ParadigmBlockEngine/src/systems/character_control_system/character_control_system.cpp \
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/humanoid_system/humanoid_system.cpp.o: \
+ /home/tyler/projects/ParadigmBlockEngine/src/systems/humanoid_system/humanoid_system.cpp \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/src/systems/character_control_system/./character_control_system.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/src/systems/humanoid_system/./humanoid_system.hpp \
  /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/glm.hpp \
  /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/detail/_fixes.hpp \
  /usr/include/c++/13/cmath /usr/include/c++/13/bits/requires_hosted.h \
@@ -575,4 +575,105 @@ CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_co
  /home/tyler/projects/ParadigmBlockEngine/external/entt/src/entt/signal/sigh.hpp \
  /home/tyler/projects/ParadigmBlockEngine/external/entt/src/entt/stl/functional.hpp \
  /home/tyler/projects/ParadigmBlockEngine/external/entt/src/entt/stl/iterator.hpp \
- /home/tyler/projects/ParadigmBlockEngine/external/entt/src/entt/stl/memory.hpp
+ /home/tyler/projects/ParadigmBlockEngine/external/entt/src/entt/stl/memory.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_stdinc.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_platform_defines.h \
+ /usr/include/string.h /usr/include/strings.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_begin_code.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_close_code.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_assert.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_asyncio.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_atomic.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_audio.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_endian.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_error.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_mutex.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_thread.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_properties.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_iostream.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_bits.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_blendmode.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_camera.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_pixels.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_surface.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_rect.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_clipboard.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_cpuinfo.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_dialog.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_video.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_dlopennote.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_events.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_gamepad.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_guid.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_joystick.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_power.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_sensor.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_keyboard.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_keycode.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_scancode.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_mouse.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_pen.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_touch.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_filesystem.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_gpu.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_haptic.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_hidapi.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_hints.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_init.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_loadso.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_locale.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_log.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_messagebox.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_metal.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_misc.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_platform.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_process.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_render.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_storage.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_system.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_time.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_timer.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_tray.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_version.h \
+ /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_oldnames.h \
+ /home/tyler/projects/ParadigmBlockEngine/src/systems/humanoid_system/./../physics_system/physics_system.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/quaternion.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/constants.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/../ext/scalar_constants.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/../ext/../detail/setup.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/../ext/scalar_constants.inl \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/constants.inl \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/matrix_transform.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/../ext/matrix_projection.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/../ext/matrix_projection.inl \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/../ext/matrix_clip_space.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/../ext/matrix_clip_space.inl \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/../ext/matrix_transform.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/../ext/matrix_transform.inl \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../gtc/matrix_transform.inl \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/vector_relational.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/vector_relational.inl \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/../detail/type_float.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/../detail/setup.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/quaternion_common.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/../ext/quaternion_geometric.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/../ext/quaternion_geometric.inl \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/quaternion_common.inl \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/quaternion_float.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/../detail/type_quat.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/../detail/../ext/quaternion_relational.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/../detail/../ext/quaternion_relational.inl \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/../detail/type_quat.inl \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/quaternion_float_precision.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/quaternion_double.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/quaternion_double_precision.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/quaternion_trigonometric.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/quaternion_trigonometric.inl \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/quaternion_transform.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../ext/quaternion_transform.inl \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/quaternion.inl \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/epsilon.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/../detail/setup.hpp \
+ /home/tyler/projects/ParadigmBlockEngine/external/glm/glm/gtc/epsilon.inl \
+ /home/tyler/projects/ParadigmBlockEngine/src/systems/humanoid_system/./../input_system/input_system.hpp

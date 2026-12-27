@@ -7,8 +7,10 @@
 #include <glm/glm.hpp>
 #include <glm/gtc/quaternion.hpp>
 
-#include "./systems/character_control_system/character_control_system.hpp"
+#include "./systems/input_system/input_system.hpp"
+#include "./systems/humanoid_system/humanoid_system.hpp"
 #include "./systems/physics_system/physics_system.hpp"
+#include "./systems/render_2d_system/render_2d_system.hpp"
 
 
 int main(int argc, char **argv)
@@ -44,15 +46,25 @@ int main(int argc, char **argv)
 
 	Uint64 lastTime = SDL_GetTicksNS();
 
-
 	entt::entity player = registry.create();
 
 	registry.emplace<PhysicsSystem::TransformComponent>(
 		player,
+		glm::vec3{100.0f, 100.0f, 0.0f},
+		glm::quat{1.0f, 0.0f, 0.0f, 0.0f},
 		glm::vec3{0.0f, 0.0f, 0.0f},
-		glm::quat{0.0f, 0.0f, 0.0f, 0.0f},
-		glm::vec3{0.0f, 0.0f, 0.0f},
-		glm::vec3{0.0f, -9.81f, 0.0f}
+		glm::vec3{0.0f, 0.0f, 0.0f}
+	);
+
+	registry.emplace<HumanoidSystem::ControlHumanoidComponent>(
+		player,
+		glm::vec3{2.0f, 0.0f, 0.0f}
+	);
+
+	registry.emplace<Render2DSystem::DrawBoxComponent>(
+		player,
+		glm::vec3{32.0f, 32.0f, 0.0f},
+		SDL_Color{255,255,255,255}
 	);
 
 
@@ -69,11 +81,20 @@ int main(int argc, char **argv)
 		
 		Uint64 currentTime = SDL_GetTicksNS();
 		float delta_seconds = (float)(currentTime - lastTime) / (double)SDL_NS_PER_SECOND;
+		lastTime = currentTime;
 		
-		CharacterControlSystem::Update(registry, delta_seconds);
+		SDL_SetRenderDrawColor(renderer, 20, 20, 25, 255);
+		SDL_RenderClear(renderer);
+		
+		HumanoidSystem::ControlHumanoids(registry, delta_seconds);
 		PhysicsSystem::Update(registry, delta_seconds);
+		Render2DSystem::DrawBoxes(registry, renderer);
+		InputSystem::Update();
 
 		SDL_Delay(1000 / 60);
+
+		SDL_RenderPresent(renderer);
+
 	}
 
 	SDL_DestroyWindow(window);

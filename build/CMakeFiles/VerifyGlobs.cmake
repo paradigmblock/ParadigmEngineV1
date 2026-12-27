@@ -1444,8 +1444,10 @@ endif()
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/tyler/projects/ParadigmBlockEngine/src/*.cpp")
 set(OLD_GLOB
   "/home/tyler/projects/ParadigmBlockEngine/src/main.cpp"
-  "/home/tyler/projects/ParadigmBlockEngine/src/systems/character_control_system/character_control_system.cpp"
+  "/home/tyler/projects/ParadigmBlockEngine/src/systems/humanoid_system/humanoid_system.cpp"
+  "/home/tyler/projects/ParadigmBlockEngine/src/systems/input_system/input_system.cpp"
   "/home/tyler/projects/ParadigmBlockEngine/src/systems/physics_system/physics_system.cpp"
+  "/home/tyler/projects/ParadigmBlockEngine/src/systems/render_2d_system/render_2d_system.cpp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")

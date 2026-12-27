@@ -9,8 +9,10 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/tyler/projects/ParadigmBlockEngine/src/main.cpp" "CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o" "gcc" "CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o.d"
-  "/home/tyler/projects/ParadigmBlockEngine/src/systems/character_control_system/character_control_system.cpp" "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_control_system.cpp.o" "gcc" "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/character_control_system/character_control_system.cpp.o.d"
+  "/home/tyler/projects/ParadigmBlockEngine/src/systems/humanoid_system/humanoid_system.cpp" "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/humanoid_system/humanoid_system.cpp.o" "gcc" "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/humanoid_system/humanoid_system.cpp.o.d"
+  "/home/tyler/projects/ParadigmBlockEngine/src/systems/input_system/input_system.cpp" "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o" "gcc" "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o.d"
   "/home/tyler/projects/ParadigmBlockEngine/src/systems/physics_system/physics_system.cpp" "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o" "gcc" "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o.d"
+  "/home/tyler/projects/ParadigmBlockEngine/src/systems/render_2d_system/render_2d_system.cpp" "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o" "gcc" "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.
