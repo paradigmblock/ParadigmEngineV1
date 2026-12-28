@@ -1,9 +1,9 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/dialog/unix/SDL_portaldialog.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/dialog/unix/SDL_portaldialog.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/dialog/unix/SDL_portaldialog.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/dialog/unix/../SDL_dialog_utils.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/dialog/unix/../../core/linux/SDL_dbus.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/dialog/unix/../SDL_dialog_utils.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/dialog/unix/../../core/linux/SDL_dbus.h \
  /usr/include/dbus-1.0/dbus/dbus.h \
  /usr/lib/x86_64-linux-gnu/dbus-1.0/include/dbus/dbus-arch-deps.h \
  /usr/include/dbus-1.0/dbus/dbus-macros.h \
@@ -24,9 +24,9 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/dialog/unix/SDL_portaldialog.c.o: \
  /usr/include/dbus-1.0/dbus/dbus-signature.h \
  /usr/include/dbus-1.0/dbus/dbus-syntax.h \
  /usr/include/dbus-1.0/dbus/dbus-threads.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/dialog/unix/../../core/linux/../../SDL_list.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/dialog/unix/../../core/linux/../../SDL_menu.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/dialog/unix/../../core/linux/../.././SDL_list.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/dialog/unix/../../core/linux/../../SDL_list.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/dialog/unix/../../core/linux/../../SDL_menu.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/dialog/unix/../../core/linux/../.././SDL_list.h \
  /usr/include/errno.h /usr/include/features.h \
  /usr/include/x86_64-linux-gnu/bits/errno.h /usr/include/linux/errno.h \
  /usr/include/x86_64-linux-gnu/asm/errno.h \

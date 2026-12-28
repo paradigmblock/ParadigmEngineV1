@@ -1,7 +1,7 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/thread/pthread/SDL_sysrwlock.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/SDL_sysrwlock.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/SDL_sysrwlock.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
  /usr/include/errno.h /usr/include/features.h \
  /usr/include/x86_64-linux-gnu/bits/errno.h /usr/include/linux/errno.h \
  /usr/include/x86_64-linux-gnu/asm/errno.h \

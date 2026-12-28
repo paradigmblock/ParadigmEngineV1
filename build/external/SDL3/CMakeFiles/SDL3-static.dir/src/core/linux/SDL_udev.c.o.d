@@ -1,8 +1,8 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/core/linux/SDL_udev.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_udev.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_udev.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_udev.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_udev.h \
  /usr/include/libudev.h /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
  /usr/include/x86_64-linux-gnu/sys/sysmacros.h /usr/include/features.h \
  /usr/include/x86_64-linux-gnu/bits/types.h \
@@ -37,5 +37,5 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/core/linux/SDL_udev.c.o: \
  /usr/include/x86_64-linux-gnu/bits/statx-generic.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct_statx_timestamp.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct_statx.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_evdev_capabilities.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../unix/SDL_poll.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_evdev_capabilities.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../unix/SDL_poll.h

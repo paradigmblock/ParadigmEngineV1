@@ -1,7 +1,7 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/core/linux/SDL_threadprio.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_threadprio.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_threadprio.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
  /usr/include/x86_64-linux-gnu/sys/time.h /usr/include/features.h \
  /usr/include/x86_64-linux-gnu/bits/types.h \
  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
@@ -38,7 +38,7 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/core/linux/SDL_threadprio.c.o: \
  /usr/include/x86_64-linux-gnu/bits/getopt_core.h \
  /usr/include/x86_64-linux-gnu/bits/unistd_ext.h \
  /usr/include/linux/close_range.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_dbus.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_dbus.h \
  /usr/include/dbus-1.0/dbus/dbus.h \
  /usr/lib/x86_64-linux-gnu/dbus-1.0/include/dbus/dbus-arch-deps.h \
  /usr/include/dbus-1.0/dbus/dbus-macros.h \
@@ -58,6 +58,6 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/core/linux/SDL_threadprio.c.o: \
  /usr/include/dbus-1.0/dbus/dbus-signature.h \
  /usr/include/dbus-1.0/dbus/dbus-syntax.h \
  /usr/include/dbus-1.0/dbus/dbus-threads.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../SDL_list.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../SDL_menu.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../.././SDL_list.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../SDL_list.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../SDL_menu.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../.././SDL_list.h

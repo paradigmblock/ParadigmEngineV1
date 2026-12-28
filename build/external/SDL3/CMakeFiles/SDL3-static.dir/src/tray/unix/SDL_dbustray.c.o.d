@@ -1,8 +1,8 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/tray/unix/SDL_dbustray.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/tray/unix/SDL_dbustray.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/tray/unix/SDL_dbustray.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/tray/unix/../../core/linux/SDL_dbus.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/tray/unix/../../core/linux/SDL_dbus.h \
  /usr/include/dbus-1.0/dbus/dbus.h \
  /usr/lib/x86_64-linux-gnu/dbus-1.0/include/dbus/dbus-arch-deps.h \
  /usr/include/dbus-1.0/dbus/dbus-macros.h \
@@ -23,14 +23,14 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/tray/unix/SDL_dbustray.c.o: \
  /usr/include/dbus-1.0/dbus/dbus-signature.h \
  /usr/include/dbus-1.0/dbus/dbus-syntax.h \
  /usr/include/dbus-1.0/dbus/dbus-threads.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/tray/unix/../../core/linux/../../SDL_list.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/tray/unix/../../core/linux/../../SDL_menu.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/tray/unix/../../core/linux/../.././SDL_list.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/tray/unix/../../video/SDL_surface_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/tray/unix/../../video/SDL_blit.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/tray/unix/../../core/unix/SDL_appid.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/tray/unix/../SDL_tray_utils.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/tray/unix/SDL_unixtray.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/tray/unix/../../core/linux/../../SDL_list.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/tray/unix/../../core/linux/../../SDL_menu.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/tray/unix/../../core/linux/../.././SDL_list.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/tray/unix/../../video/SDL_surface_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/tray/unix/../../video/SDL_blit.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/tray/unix/../../core/unix/SDL_appid.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/tray/unix/../SDL_tray_utils.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/tray/unix/SDL_unixtray.h \
  /usr/include/unistd.h /usr/include/features.h \
  /usr/include/x86_64-linux-gnu/bits/posix_opt.h \
  /usr/include/x86_64-linux-gnu/bits/environments.h \

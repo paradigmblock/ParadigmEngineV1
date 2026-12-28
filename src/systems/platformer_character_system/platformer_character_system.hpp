@@ -3,8 +3,8 @@
 #include <entt/entt.hpp>
 #include <SDL3/SDL.h>
 #include <iostream>
-#include "../physics_system/physics_system.hpp"
-#include "../input_system/input_system.hpp"
+//#include "../physics_system/physics_system.hpp"
+/*#include "../input_system/input_system.hpp"
 
 namespace PlatformerCharactersystem
 {
@@ -18,4 +18,4 @@ namespace PlatformerCharactersystem
 	};
 
 	void ControlPlatformerCharacters(entt::registry& registry, float dt);
-}
+}*/

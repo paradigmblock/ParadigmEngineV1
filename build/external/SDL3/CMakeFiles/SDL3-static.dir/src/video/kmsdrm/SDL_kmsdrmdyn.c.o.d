@@ -1,8 +1,8 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/video/kmsdrm/SDL_kmsdrmdyn.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmdyn.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmdyn.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmdyn.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmdyn.h \
  /usr/include/xf86drm.h /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
  /usr/include/x86_64-linux-gnu/sys/types.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
@@ -21,4 +21,4 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/video/kmsdrm/SDL_kmsdrmdyn.c.o: \
  /usr/include/libdrm/drm_mode.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h /usr/include/gbm.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmsym.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmsym.h

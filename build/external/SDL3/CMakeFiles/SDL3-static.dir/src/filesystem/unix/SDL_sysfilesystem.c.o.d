@@ -1,8 +1,8 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/filesystem/unix/SDL_sysfilesystem.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/filesystem/unix/SDL_sysfilesystem.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/filesystem/unix/SDL_sysfilesystem.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/filesystem/unix/../SDL_sysfilesystem.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/filesystem/unix/../SDL_sysfilesystem.h \
  /usr/include/stdio.h /usr/include/x86_64-linux-gnu/sys/stat.h \
  /usr/include/features.h /usr/include/x86_64-linux-gnu/bits/types.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \

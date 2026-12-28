@@ -1,4 +1,4 @@
-# Install script for directory: /home/tyler/projects/ParadigmBlockEngine/external/SDL3
+# Install script for directory: /home/tyler/projects/ParadigmEngine/external/SDL3
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

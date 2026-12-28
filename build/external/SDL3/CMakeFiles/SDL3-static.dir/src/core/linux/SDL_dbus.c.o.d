@@ -1,12 +1,12 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/core/linux/SDL_dbus.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_dbus.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_dbus.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../SDL_list.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../SDL_menu.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../.././SDL_list.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../stdlib/SDL_vacopy.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_dbus.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../SDL_list.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../SDL_menu.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../.././SDL_list.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../stdlib/SDL_vacopy.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_dbus.h \
  /usr/include/dbus-1.0/dbus/dbus.h \
  /usr/lib/x86_64-linux-gnu/dbus-1.0/include/dbus/dbus-arch-deps.h \
  /usr/include/dbus-1.0/dbus/dbus-macros.h \

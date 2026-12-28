@@ -1,9 +1,9 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/core/linux/SDL_ime.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_ime.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_ime.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_ime.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_ibus.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_ime.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_ibus.h \
  /usr/include/ibus-1.0/ibus.h /usr/include/ibus-1.0/ibusversion.h \
  /usr/include/ibus-1.0/ibusshare.h /usr/include/glib-2.0/glib.h \
  /usr/include/glib-2.0/glib/galloca.h /usr/include/glib-2.0/glib/gtypes.h \
@@ -365,4 +365,4 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/core/linux/SDL_ime.c.o: \
  /usr/include/ibus-1.0/ibusxevent.h \
  /usr/include/ibus-1.0/ibusaccelgroup.h /usr/include/ibus-1.0/ibustypes.h \
  /usr/include/ibus-1.0/ibuskeysyms-compat.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_fcitx.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_fcitx.h

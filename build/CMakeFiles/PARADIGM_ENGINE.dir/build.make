@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/tyler/projects/ParadigmBlockEngine
+CMAKE_SOURCE_DIR = /home/tyler/projects/ParadigmEngine
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/tyler/projects/ParadigmBlockEngine/build
+CMAKE_BINARY_DIR = /home/tyler/projects/ParadigmEngine/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/PARADIGM_ENGINE.dir/depend.make
@@ -70,80 +70,125 @@ include CMakeFiles/PARADIGM_ENGINE.dir/progress.make
 include CMakeFiles/PARADIGM_ENGINE.dir/flags.make
 
 CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/flags.make
-CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o: /home/tyler/projects/ParadigmBlockEngine/src/main.cpp
+CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o: /home/tyler/projects/ParadigmEngine/src/main.cpp
 CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o -MF CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o.d -o CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o -c /home/tyler/projects/ParadigmBlockEngine/src/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tyler/projects/ParadigmEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o -MF CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o.d -o CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o -c /home/tyler/projects/ParadigmEngine/src/main.cpp
 
 CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tyler/projects/ParadigmBlockEngine/src/main.cpp > CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tyler/projects/ParadigmEngine/src/main.cpp > CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.i
 
 CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tyler/projects/ParadigmBlockEngine/src/main.cpp -o CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tyler/projects/ParadigmEngine/src/main.cpp -o CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.s
 
 CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/flags.make
-CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o: /home/tyler/projects/ParadigmBlockEngine/src/systems/input_system/input_system.cpp
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o: /home/tyler/projects/ParadigmEngine/src/systems/input_system/input_system.cpp
 CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o -MF CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o.d -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o -c /home/tyler/projects/ParadigmBlockEngine/src/systems/input_system/input_system.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tyler/projects/ParadigmEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o -MF CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o.d -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o -c /home/tyler/projects/ParadigmEngine/src/systems/input_system/input_system.cpp
 
 CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tyler/projects/ParadigmBlockEngine/src/systems/input_system/input_system.cpp > CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tyler/projects/ParadigmEngine/src/systems/input_system/input_system.cpp > CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.i
 
 CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tyler/projects/ParadigmBlockEngine/src/systems/input_system/input_system.cpp -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tyler/projects/ParadigmEngine/src/systems/input_system/input_system.cpp -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.s
 
-CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/flags.make
-CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o: /home/tyler/projects/ParadigmBlockEngine/src/systems/physics_system/physics_system.cpp
-CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o -MF CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o.d -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o -c /home/tyler/projects/ParadigmBlockEngine/src/systems/physics_system/physics_system.cpp
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/flags.make
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.o: /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/collision/collision.cpp
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tyler/projects/ParadigmEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.o -MF CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.o.d -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.o -c /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/collision/collision.cpp
 
-CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tyler/projects/ParadigmBlockEngine/src/systems/physics_system/physics_system.cpp > CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.i
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/collision/collision.cpp > CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.i
 
-CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tyler/projects/ParadigmBlockEngine/src/systems/physics_system/physics_system.cpp -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.s
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/collision/collision.cpp -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.s
+
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/flags.make
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.o: /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/kinematics/kinematics.cpp
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tyler/projects/ParadigmEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.o -MF CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.o.d -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.o -c /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/kinematics/kinematics.cpp
+
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/kinematics/kinematics.cpp > CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.i
+
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/kinematics/kinematics.cpp -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.s
+
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/flags.make
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.o: /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/physics.cpp
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tyler/projects/ParadigmEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.o -MF CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.o.d -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.o -c /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/physics.cpp
+
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/physics.cpp > CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.i
+
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/physics.cpp -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.s
+
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/flags.make
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.o: /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/rigid_body/rigid_body.cpp
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tyler/projects/ParadigmEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.o -MF CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.o.d -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.o -c /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/rigid_body/rigid_body.cpp
+
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/rigid_body/rigid_body.cpp > CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.i
+
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tyler/projects/ParadigmEngine/src/systems/paradigm/physics/rigid_body/rigid_body.cpp -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.s
 
 CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/flags.make
-CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o: /home/tyler/projects/ParadigmBlockEngine/src/systems/platformer_character_system/platformer_character_system.cpp
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o: /home/tyler/projects/ParadigmEngine/src/systems/platformer_character_system/platformer_character_system.cpp
 CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o -MF CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o.d -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o -c /home/tyler/projects/ParadigmBlockEngine/src/systems/platformer_character_system/platformer_character_system.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tyler/projects/ParadigmEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o -MF CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o.d -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o -c /home/tyler/projects/ParadigmEngine/src/systems/platformer_character_system/platformer_character_system.cpp
 
 CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tyler/projects/ParadigmBlockEngine/src/systems/platformer_character_system/platformer_character_system.cpp > CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tyler/projects/ParadigmEngine/src/systems/platformer_character_system/platformer_character_system.cpp > CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.i
 
 CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tyler/projects/ParadigmBlockEngine/src/systems/platformer_character_system/platformer_character_system.cpp -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tyler/projects/ParadigmEngine/src/systems/platformer_character_system/platformer_character_system.cpp -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.s
 
 CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/flags.make
-CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o: /home/tyler/projects/ParadigmBlockEngine/src/systems/render_2d_system/render_2d_system.cpp
+CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o: /home/tyler/projects/ParadigmEngine/src/systems/render_2d_system/render_2d_system.cpp
 CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o: CMakeFiles/PARADIGM_ENGINE.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o -MF CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o.d -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o -c /home/tyler/projects/ParadigmBlockEngine/src/systems/render_2d_system/render_2d_system.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tyler/projects/ParadigmEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o -MF CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o.d -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o -c /home/tyler/projects/ParadigmEngine/src/systems/render_2d_system/render_2d_system.cpp
 
 CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tyler/projects/ParadigmBlockEngine/src/systems/render_2d_system/render_2d_system.cpp > CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tyler/projects/ParadigmEngine/src/systems/render_2d_system/render_2d_system.cpp > CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.i
 
 CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tyler/projects/ParadigmBlockEngine/src/systems/render_2d_system/render_2d_system.cpp -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tyler/projects/ParadigmEngine/src/systems/render_2d_system/render_2d_system.cpp -o CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.s
 
 # Object files for target PARADIGM_ENGINE
 PARADIGM_ENGINE_OBJECTS = \
 "CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o" \
 "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o" \
-"CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o" \
+"CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.o" \
+"CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.o" \
+"CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.o" \
+"CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.o" \
 "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o" \
 "CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o"
 
@@ -152,14 +197,17 @@ PARADIGM_ENGINE_EXTERNAL_OBJECTS =
 
 PARADIGM_ENGINE: CMakeFiles/PARADIGM_ENGINE.dir/src/main.cpp.o
 PARADIGM_ENGINE: CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.o
-PARADIGM_ENGINE: CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o
+PARADIGM_ENGINE: CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.o
+PARADIGM_ENGINE: CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.o
+PARADIGM_ENGINE: CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.o
+PARADIGM_ENGINE: CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.o
 PARADIGM_ENGINE: CMakeFiles/PARADIGM_ENGINE.dir/src/systems/platformer_character_system/platformer_character_system.cpp.o
 PARADIGM_ENGINE: CMakeFiles/PARADIGM_ENGINE.dir/src/systems/render_2d_system/render_2d_system.cpp.o
 PARADIGM_ENGINE: CMakeFiles/PARADIGM_ENGINE.dir/build.make
-PARADIGM_ENGINE: internal/liblinear_algebra.a
 PARADIGM_ENGINE: external/SDL3/libSDL3.a
+PARADIGM_ENGINE: external/JoltPhysics/Build/libJolt.a
 PARADIGM_ENGINE: CMakeFiles/PARADIGM_ENGINE.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable PARADIGM_ENGINE"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/tyler/projects/ParadigmEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable PARADIGM_ENGINE"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/PARADIGM_ENGINE.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -171,6 +219,6 @@ CMakeFiles/PARADIGM_ENGINE.dir/clean:
 .PHONY : CMakeFiles/PARADIGM_ENGINE.dir/clean
 
 CMakeFiles/PARADIGM_ENGINE.dir/depend:
-	cd /home/tyler/projects/ParadigmBlockEngine/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/tyler/projects/ParadigmBlockEngine /home/tyler/projects/ParadigmBlockEngine /home/tyler/projects/ParadigmBlockEngine/build /home/tyler/projects/ParadigmBlockEngine/build /home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles/PARADIGM_ENGINE.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/tyler/projects/ParadigmEngine/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/tyler/projects/ParadigmEngine /home/tyler/projects/ParadigmEngine /home/tyler/projects/ParadigmEngine/build /home/tyler/projects/ParadigmEngine/build /home/tyler/projects/ParadigmEngine/build/CMakeFiles/PARADIGM_ENGINE.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/PARADIGM_ENGINE.dir/depend
 

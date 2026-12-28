@@ -1,8 +1,8 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/video/wayland/SDL_waylanddyn.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/wayland/SDL_waylanddyn.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/wayland/SDL_waylanddyn.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/wayland/SDL_waylanddyn.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/wayland/SDL_waylanddyn.h \
  /usr/include/wayland-cursor.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
  /usr/include/wayland-util.h /usr/include/math.h \
@@ -16,8 +16,8 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/video/wayland/SDL_waylanddyn.c.o: \
  /usr/include/xkbcommon/xkbcommon-compose.h \
  /usr/include/wayland-client-core.h /usr/include/wayland-util.h \
  /usr/include/wayland-version.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/wayland/SDL_waylandsym.h \
- /home/tyler/projects/ParadigmBlockEngine/build/external/SDL3/wayland-generated-protocols/wayland-client-protocol.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/wayland/SDL_waylandsym.h \
+ /home/tyler/projects/ParadigmEngine/build/external/SDL3/wayland-generated-protocols/wayland-client-protocol.h \
  /usr/include/wayland-client.h /usr/include/wayland-client-core.h \
  /usr/include/wayland-client-protocol.h /usr/include/wayland-egl.h \
  /usr/include/wayland-egl-core.h /usr/include/libdecor-0/libdecor.h \

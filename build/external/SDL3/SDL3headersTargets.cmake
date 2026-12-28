@@ -54,7 +54,7 @@ unset(_cmake_expected_targets)
 add_library(SDL3::Headers INTERFACE IMPORTED)
 
 set_target_properties(SDL3::Headers PROPERTIES
-  INTERFACE_INCLUDE_DIRECTORIES "/home/tyler/projects/ParadigmBlockEngine/build/external/SDL3/include-revision;/home/tyler/projects/ParadigmBlockEngine/external/SDL3/include"
+  INTERFACE_INCLUDE_DIRECTORIES "/home/tyler/projects/ParadigmEngine/build/external/SDL3/include-revision;/home/tyler/projects/ParadigmEngine/external/SDL3/include"
 )
 
 # This file does not depend on other imported targets which have

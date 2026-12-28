@@ -1,8 +1,8 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/core/unix/SDL_fribidi.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/unix/SDL_fribidi.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/unix/SDL_fribidi.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/unix/SDL_fribidi.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/unix/SDL_fribidi.h \
  /usr/include/x86_64-linux-gnu/sys/types.h /usr/include/fribidi/fribidi.h \
  /usr/include/fribidi/fribidi-common.h \
  /usr/include/fribidi/fribidi-config.h \

@@ -4,10 +4,14 @@
 #include <entt/entt.hpp>
 #include <glm/glm.hpp>
 
-#include "./systems/input_system/input_system.hpp"
-#include "./systems/platformer_character_system/platformer_character_system.hpp"
-#include "./systems/physics_system/physics_system.hpp"
-#include "./systems/render_2d_system/render_2d_system.hpp"
+//#include "./systems/input_system/input_system.hpp"
+//#include "./systems/platformer_character_system/platformer_character_system.hpp"
+//#include "./systems/render_2d_system/render_2d_system.hpp"
+#include "./systems/paradigm/physics/collision/collision.hpp"
+#include "./systems/paradigm/physics/kinematics/kinematics.hpp"
+#include "./systems/paradigm/physics/rigid_body/rigid_body.hpp"
+#include "./systems/paradigm/core/core.hpp"
+#include "./systems/paradigm/physics/physics.hpp"
 
 
 int main(int argc, char **argv)
@@ -43,30 +47,31 @@ int main(int argc, char **argv)
 
 	entt::registry registry;
 
-	entt::entity player = registry.create();
+	paradigm::physics::init();
 
-	registry.emplace<PhysicsSystem::TransformComponent>(
-		player,
-		glm::vec3{100.0f, 100.0f, 0.0f}, //position
-		glm::quat{1.0f, 0.0f, 0.0f, 0.0f}, //quaternion
-		glm::vec3{0.0f, 0.0f, 0.0f}, //acceleration
-		glm::vec3{0.0f, 0.0f, 0.0f} //velocity
+	auto box = registry.create();
+	registry.emplace<paradigm::core::Transform>(
+		box, 
+		glm::vec3{0.0f, 10.0f, 0.0f},     // position
+		glm::quat{1.0f, 0.0f, 0.0f, 0.0f} // rotation (identity)
 	);
+	registry.emplace<paradigm::physics::rigid_body::RigidBody>(box);
+	paradigm::physics::create_body(registry, box);
 
-	registry.emplace<PlatformerCharacterSystem::ControlPlatformerCharacterComponent>(
-		player,
-		glm::vec3{0.0f, 0.0f, 0.0f}, //wishDirection
-		64.0f*70.0f, //movementAcceleration
-		64.0f * 400.0f, //maxSpeed
-		64.0f * 1000.0f, //maxAcceleration
-		10.0f //coeffFriction
-	);
+	//registry.emplace<PlatformerCharacterSystem::ControlPlatformerCharacterComponent>(
+		//player,
+		//glm::vec3{0.0f, 0.0f, 0.0f}, //wishDirection
+		//64.0f*70.0f, //movementAcceleration
+		//64.0f * 400.0f, //maxSpeed
+		//64.0f * 1000.0f, //maxAcceleration
+		//10.0f //coeffFriction
+	//);
 
-	registry.emplace<Render2DSystem::DrawBoxComponent>(
-		player,
-		glm::vec3{32.0f, 32.0f, 0.0f},
-		SDL_Color{255,255,255,255}
-	);
+	//registry.emplace<Render2DSystem::DrawBoxComponent>(
+		//player,
+		//glm::vec3{32.0f, 32.0f, 0.0f},
+		//SDL_Color{255,255,255,255}
+	//);
 
 
 	while(running) //main game loop
@@ -85,17 +90,18 @@ int main(int argc, char **argv)
 		
 		SDL_SetRenderDrawColor(renderer, 20, 20, 25, 255);
 		SDL_RenderClear(renderer);
-		
-		PlatformerCharacterSystem::ControlPlatformerCharacters(registry, delta_seconds);
-		PhysicsSystem::Update(registry, delta_seconds);
-		Render2DSystem::DrawBoxes(registry, renderer);
-		InputSystem::Update();
 
+		paradigm::physics::step(registry, 1.0f / 60.0f);
+
+		auto& tf = registry.get<paradigm::core::Transform>(box);
+		std::cout << "Box Y: " << tf.position.y << '\n';
+		
 		SDL_Delay(1000 / 60);
 
 		SDL_RenderPresent(renderer);
 	}
 
+	paradigm::physics::shutdown();
 	SDL_DestroyWindow(window);
 	SDL_Quit();
 	return 0;

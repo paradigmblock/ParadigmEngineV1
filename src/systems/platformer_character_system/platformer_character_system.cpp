@@ -1,8 +1,8 @@
-#include "./platformer_character_system.hpp"
+/*#include "./platformer_character_system.hpp"
 
 void PlatformerCharacterSystem::ControlPlatformerCharacters(entt::registry& registry, float dt)
 {
-	auto view = registry.view<ControlPlatformerCharacterComponent, PhysicsSystem::TransformComponent>();
+/*	auto view = registry.view<ControlPlatformerCharacterComponent, PhysicsSystem::TransformComponent>();
 
 	float moveX = InputSystem::GetHorizontalAxis();
 	float moveY = InputSystem::GetVerticalAxis();
@@ -46,3 +46,4 @@ void PlatformerCharacterSystem::ControlPlatformerCharacters(entt::registry& regi
 		SDL_Log("E:%u    P:(%8.2f, %8.2f, %8.2f)    V:(%8.2f, %8.2f, %8.2f)    A:(%8.2f, %8.2f, %8.2f)", entt::to_integral(entity), transform.position.x, transform.position.y, transform.position.z, transform.velocity.x, transform.velocity.y, transform.velocity.z, transform.acceleration.x, transform.acceleration.y, transform.acceleration.z);
 	}
 }
+	*/

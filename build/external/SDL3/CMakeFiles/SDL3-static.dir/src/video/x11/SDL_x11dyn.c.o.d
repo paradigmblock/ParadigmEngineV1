@@ -1,8 +1,8 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/video/x11/SDL_x11dyn.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/x11/SDL_x11dyn.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/x11/SDL_x11dyn.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/x11/SDL_x11dyn.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/x11/SDL_x11dyn.h \
  /usr/include/X11/Xlib.h /usr/include/x86_64-linux-gnu/sys/types.h \
  /usr/include/X11/X.h /usr/include/X11/Xfuncproto.h \
  /usr/include/X11/Xosdefs.h \
@@ -71,4 +71,4 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/video/x11/SDL_x11dyn.c.o: \
  /usr/include/X11/extensions/XTest.h \
  /usr/include/X11/extensions/xtestconst.h \
  /usr/include/X11/extensions/XInput.h /usr/include/X11/extensions/XI.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/x11/SDL_x11sym.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/x11/SDL_x11sym.h

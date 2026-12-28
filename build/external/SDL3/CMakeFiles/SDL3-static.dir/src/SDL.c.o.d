@@ -1,8 +1,8 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/SDL.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/build/external/SDL3/include-revision/SDL3/SDL_revision.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/build/external/SDL3/include-revision/SDL3/SDL_revision.h \
  /usr/include/unistd.h /usr/include/features.h \
  /usr/include/x86_64-linux-gnu/bits/posix_opt.h \
  /usr/include/x86_64-linux-gnu/bits/environments.h \
@@ -14,8 +14,8 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/SDL.c.o: \
  /usr/include/x86_64-linux-gnu/bits/getopt_core.h \
  /usr/include/x86_64-linux-gnu/bits/unistd_ext.h \
  /usr/include/linux/close_range.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_dbus.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_dbus.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
  /usr/include/dbus-1.0/dbus/dbus.h \
  /usr/lib/x86_64-linux-gnu/dbus-1.0/include/dbus/dbus-arch-deps.h \
  /usr/include/dbus-1.0/dbus/dbus-macros.h \
@@ -35,47 +35,47 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/SDL.c.o: \
  /usr/include/dbus-1.0/dbus/dbus-signature.h \
  /usr/include/dbus-1.0/dbus/dbus-syntax.h \
  /usr/include/dbus-1.0/dbus/dbus-threads.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../SDL_list.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../SDL_menu.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../.././SDL_list.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_assert_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_hints_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_log_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_properties_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/audio/SDL_sysaudio.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/camera/SDL_camera_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/camera/../SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/cpuinfo/SDL_cpuinfo_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/events/SDL_events_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/events/../video/SDL_sysvideo.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_vulkan.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_stdinc.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_error.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_video.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_begin_code.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_close_code.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/events/../video/SDL_surface_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/events/../video/SDL_blit.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/events/SDL_clipboardevents_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/events/SDL_displayevents_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/events/SDL_dropevents_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/events/SDL_keyboard_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/events/SDL_keymap_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/events/SDL_mouse_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/events/SDL_touch_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/events/SDL_pen_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/events/../SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/events/SDL_windowevents_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/haptic/SDL_haptic_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/SDL_gamepad_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/SDL_joystick_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/render/SDL_sysrender.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/render/../video/SDL_surface_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/render/SDL_yuv_sw_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/sensor/SDL_sensor_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/stdlib/SDL_getenv_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/SDL_thread_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/SDL_systhread_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../SDL_list.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../SDL_menu.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../.././SDL_list.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_assert_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_hints_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_log_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_properties_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/audio/SDL_sysaudio.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/camera/SDL_camera_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/camera/../SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/cpuinfo/SDL_cpuinfo_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/events/SDL_events_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/events/../video/SDL_sysvideo.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_vulkan.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_stdinc.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_error.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_video.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_begin_code.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_close_code.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/events/../video/SDL_surface_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/events/../video/SDL_blit.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/events/SDL_clipboardevents_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/events/SDL_displayevents_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/events/SDL_dropevents_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/events/SDL_keyboard_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/events/SDL_keymap_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/events/SDL_mouse_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/events/SDL_touch_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/events/SDL_pen_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/events/../SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/events/SDL_windowevents_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/haptic/SDL_haptic_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/SDL_gamepad_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/SDL_joystick_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/render/SDL_sysrender.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/render/../video/SDL_surface_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/render/SDL_yuv_sw_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/sensor/SDL_sensor_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/stdlib/SDL_getenv_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/SDL_thread_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/SDL_systhread_c.h \
  /usr/include/pthread.h /usr/include/sched.h \
  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
@@ -97,14 +97,14 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/SDL.c.o: \
  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/../SDL_error_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/../SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/tray/SDL_tray_utils.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/SDL_pixels_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/SDL_blit.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/SDL_surface_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/SDL_video_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/filesystem/SDL_filesystem_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/io/SDL_asyncio_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/io/../SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/timer/SDL_timer_c.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/../SDL_error_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/../SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/tray/SDL_tray_utils.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/SDL_pixels_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/SDL_blit.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/SDL_surface_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/SDL_video_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/filesystem/SDL_filesystem_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/io/SDL_asyncio_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/io/../SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/timer/SDL_timer_c.h

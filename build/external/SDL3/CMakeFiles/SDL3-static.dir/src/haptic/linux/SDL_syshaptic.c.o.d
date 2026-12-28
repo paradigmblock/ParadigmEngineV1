@@ -1,11 +1,11 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/haptic/linux/SDL_syshaptic.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/haptic/linux/SDL_syshaptic.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/haptic/linux/SDL_syshaptic.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/haptic/linux/../SDL_syshaptic.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/haptic/linux/../../joystick/SDL_sysjoystick.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/haptic/linux/../../joystick/SDL_joystick_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/haptic/linux/../../joystick/linux/SDL_sysjoystick_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/haptic/linux/../SDL_syshaptic.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/haptic/linux/../../joystick/SDL_sysjoystick.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/haptic/linux/../../joystick/SDL_joystick_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/haptic/linux/../../joystick/linux/SDL_sysjoystick_c.h \
  /usr/include/linux/input.h /usr/include/x86_64-linux-gnu/sys/time.h \
  /usr/include/features.h /usr/include/x86_64-linux-gnu/bits/types.h \
  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
@@ -29,8 +29,8 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/haptic/linux/SDL_syshaptic.c.o: \
  /usr/include/x86_64-linux-gnu/asm/posix_types_64.h \
  /usr/include/asm-generic/posix_types.h \
  /usr/include/linux/input-event-codes.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/haptic/linux/../../core/linux/SDL_evdev_capabilities.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/haptic/linux/../../core/linux/SDL_udev.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/haptic/linux/../../core/linux/SDL_evdev_capabilities.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/haptic/linux/../../core/linux/SDL_udev.h \
  /usr/include/libudev.h /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
  /usr/include/x86_64-linux-gnu/sys/sysmacros.h \
  /usr/include/x86_64-linux-gnu/bits/sysmacros.h /usr/include/unistd.h \

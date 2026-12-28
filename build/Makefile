@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/tyler/projects/ParadigmBlockEngine
+CMAKE_SOURCE_DIR = /home/tyler/projects/ParadigmEngine
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/tyler/projects/ParadigmBlockEngine/build
+CMAKE_BINARY_DIR = /home/tyler/projects/ParadigmEngine/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -85,11 +85,56 @@ rebuild_cache:
 rebuild_cache/fast: rebuild_cache
 .PHONY : rebuild_cache/fast
 
+# Special rule for the target list_install_components
+list_install_components:
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Available install components are: \"Unspecified\""
+.PHONY : list_install_components
+
+# Special rule for the target list_install_components
+list_install_components/fast: list_install_components
+.PHONY : list_install_components/fast
+
+# Special rule for the target install
+install: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Install the project..."
+	/usr/bin/cmake -P cmake_install.cmake
+.PHONY : install
+
+# Special rule for the target install
+install/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Install the project..."
+	/usr/bin/cmake -P cmake_install.cmake
+.PHONY : install/fast
+
+# Special rule for the target install/local
+install/local: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing only the local directory..."
+	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
+.PHONY : install/local
+
+# Special rule for the target install/local
+install/local/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing only the local directory..."
+	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
+.PHONY : install/local/fast
+
+# Special rule for the target install/strip
+install/strip: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing the project stripped..."
+	/usr/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
+.PHONY : install/strip
+
+# Special rule for the target install/strip
+install/strip/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing the project stripped..."
+	/usr/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
+.PHONY : install/strip/fast
+
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles /home/tyler/projects/ParadigmBlockEngine/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/tyler/projects/ParadigmEngine/build/CMakeFiles /home/tyler/projects/ParadigmEngine/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/tyler/projects/ParadigmEngine/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -113,22 +158,9 @@ preinstall/fast:
 
 # clear depends
 depend:
-	$(CMAKE_COMMAND) -P /home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles/VerifyGlobs.cmake
+	$(CMAKE_COMMAND) -P /home/tyler/projects/ParadigmEngine/build/CMakeFiles/VerifyGlobs.cmake
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
-
-#=============================================================================
-# Target rules for targets named linear_algebra
-
-# Build rule for target.
-linear_algebra: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 linear_algebra
-.PHONY : linear_algebra
-
-# fast build rule for target.
-linear_algebra/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/linear_algebra.dir/build.make CMakeFiles/linear_algebra.dir/build
-.PHONY : linear_algebra/fast
 
 #=============================================================================
 # Target rules for targets named PARADIGM_ENGINE
@@ -169,29 +201,18 @@ SDL3_test/fast:
 	$(MAKE) $(MAKESILENT) -f external/SDL3/CMakeFiles/SDL3_test.dir/build.make external/SDL3/CMakeFiles/SDL3_test.dir/build
 .PHONY : SDL3_test/fast
 
-internal/linear_algebra/src/linear_algebra.o: internal/linear_algebra/src/linear_algebra.cpp.o
-.PHONY : internal/linear_algebra/src/linear_algebra.o
+#=============================================================================
+# Target rules for targets named Jolt
 
-# target to build an object file
-internal/linear_algebra/src/linear_algebra.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/linear_algebra.dir/build.make CMakeFiles/linear_algebra.dir/internal/linear_algebra/src/linear_algebra.cpp.o
-.PHONY : internal/linear_algebra/src/linear_algebra.cpp.o
+# Build rule for target.
+Jolt: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 Jolt
+.PHONY : Jolt
 
-internal/linear_algebra/src/linear_algebra.i: internal/linear_algebra/src/linear_algebra.cpp.i
-.PHONY : internal/linear_algebra/src/linear_algebra.i
-
-# target to preprocess a source file
-internal/linear_algebra/src/linear_algebra.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/linear_algebra.dir/build.make CMakeFiles/linear_algebra.dir/internal/linear_algebra/src/linear_algebra.cpp.i
-.PHONY : internal/linear_algebra/src/linear_algebra.cpp.i
-
-internal/linear_algebra/src/linear_algebra.s: internal/linear_algebra/src/linear_algebra.cpp.s
-.PHONY : internal/linear_algebra/src/linear_algebra.s
-
-# target to generate assembly for a file
-internal/linear_algebra/src/linear_algebra.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/linear_algebra.dir/build.make CMakeFiles/linear_algebra.dir/internal/linear_algebra/src/linear_algebra.cpp.s
-.PHONY : internal/linear_algebra/src/linear_algebra.cpp.s
+# fast build rule for target.
+Jolt/fast:
+	$(MAKE) $(MAKESILENT) -f external/JoltPhysics/Build/CMakeFiles/Jolt.dir/build.make external/JoltPhysics/Build/CMakeFiles/Jolt.dir/build
+.PHONY : Jolt/fast
 
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
@@ -241,29 +262,101 @@ src/systems/input_system/input_system.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/input_system/input_system.cpp.s
 .PHONY : src/systems/input_system/input_system.cpp.s
 
-src/systems/physics_system/physics_system.o: src/systems/physics_system/physics_system.cpp.o
-.PHONY : src/systems/physics_system/physics_system.o
+src/systems/paradigm/physics/collision/collision.o: src/systems/paradigm/physics/collision/collision.cpp.o
+.PHONY : src/systems/paradigm/physics/collision/collision.o
 
 # target to build an object file
-src/systems/physics_system/physics_system.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.o
-.PHONY : src/systems/physics_system/physics_system.cpp.o
+src/systems/paradigm/physics/collision/collision.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.o
+.PHONY : src/systems/paradigm/physics/collision/collision.cpp.o
 
-src/systems/physics_system/physics_system.i: src/systems/physics_system/physics_system.cpp.i
-.PHONY : src/systems/physics_system/physics_system.i
+src/systems/paradigm/physics/collision/collision.i: src/systems/paradigm/physics/collision/collision.cpp.i
+.PHONY : src/systems/paradigm/physics/collision/collision.i
 
 # target to preprocess a source file
-src/systems/physics_system/physics_system.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.i
-.PHONY : src/systems/physics_system/physics_system.cpp.i
+src/systems/paradigm/physics/collision/collision.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.i
+.PHONY : src/systems/paradigm/physics/collision/collision.cpp.i
 
-src/systems/physics_system/physics_system.s: src/systems/physics_system/physics_system.cpp.s
-.PHONY : src/systems/physics_system/physics_system.s
+src/systems/paradigm/physics/collision/collision.s: src/systems/paradigm/physics/collision/collision.cpp.s
+.PHONY : src/systems/paradigm/physics/collision/collision.s
 
 # target to generate assembly for a file
-src/systems/physics_system/physics_system.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/physics_system/physics_system.cpp.s
-.PHONY : src/systems/physics_system/physics_system.cpp.s
+src/systems/paradigm/physics/collision/collision.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/collision/collision.cpp.s
+.PHONY : src/systems/paradigm/physics/collision/collision.cpp.s
+
+src/systems/paradigm/physics/kinematics/kinematics.o: src/systems/paradigm/physics/kinematics/kinematics.cpp.o
+.PHONY : src/systems/paradigm/physics/kinematics/kinematics.o
+
+# target to build an object file
+src/systems/paradigm/physics/kinematics/kinematics.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.o
+.PHONY : src/systems/paradigm/physics/kinematics/kinematics.cpp.o
+
+src/systems/paradigm/physics/kinematics/kinematics.i: src/systems/paradigm/physics/kinematics/kinematics.cpp.i
+.PHONY : src/systems/paradigm/physics/kinematics/kinematics.i
+
+# target to preprocess a source file
+src/systems/paradigm/physics/kinematics/kinematics.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.i
+.PHONY : src/systems/paradigm/physics/kinematics/kinematics.cpp.i
+
+src/systems/paradigm/physics/kinematics/kinematics.s: src/systems/paradigm/physics/kinematics/kinematics.cpp.s
+.PHONY : src/systems/paradigm/physics/kinematics/kinematics.s
+
+# target to generate assembly for a file
+src/systems/paradigm/physics/kinematics/kinematics.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/kinematics/kinematics.cpp.s
+.PHONY : src/systems/paradigm/physics/kinematics/kinematics.cpp.s
+
+src/systems/paradigm/physics/physics.o: src/systems/paradigm/physics/physics.cpp.o
+.PHONY : src/systems/paradigm/physics/physics.o
+
+# target to build an object file
+src/systems/paradigm/physics/physics.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.o
+.PHONY : src/systems/paradigm/physics/physics.cpp.o
+
+src/systems/paradigm/physics/physics.i: src/systems/paradigm/physics/physics.cpp.i
+.PHONY : src/systems/paradigm/physics/physics.i
+
+# target to preprocess a source file
+src/systems/paradigm/physics/physics.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.i
+.PHONY : src/systems/paradigm/physics/physics.cpp.i
+
+src/systems/paradigm/physics/physics.s: src/systems/paradigm/physics/physics.cpp.s
+.PHONY : src/systems/paradigm/physics/physics.s
+
+# target to generate assembly for a file
+src/systems/paradigm/physics/physics.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/physics.cpp.s
+.PHONY : src/systems/paradigm/physics/physics.cpp.s
+
+src/systems/paradigm/physics/rigid_body/rigid_body.o: src/systems/paradigm/physics/rigid_body/rigid_body.cpp.o
+.PHONY : src/systems/paradigm/physics/rigid_body/rigid_body.o
+
+# target to build an object file
+src/systems/paradigm/physics/rigid_body/rigid_body.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.o
+.PHONY : src/systems/paradigm/physics/rigid_body/rigid_body.cpp.o
+
+src/systems/paradigm/physics/rigid_body/rigid_body.i: src/systems/paradigm/physics/rigid_body/rigid_body.cpp.i
+.PHONY : src/systems/paradigm/physics/rigid_body/rigid_body.i
+
+# target to preprocess a source file
+src/systems/paradigm/physics/rigid_body/rigid_body.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.i
+.PHONY : src/systems/paradigm/physics/rigid_body/rigid_body.cpp.i
+
+src/systems/paradigm/physics/rigid_body/rigid_body.s: src/systems/paradigm/physics/rigid_body/rigid_body.cpp.s
+.PHONY : src/systems/paradigm/physics/rigid_body/rigid_body.s
+
+# target to generate assembly for a file
+src/systems/paradigm/physics/rigid_body/rigid_body.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PARADIGM_ENGINE.dir/build.make CMakeFiles/PARADIGM_ENGINE.dir/src/systems/paradigm/physics/rigid_body/rigid_body.cpp.s
+.PHONY : src/systems/paradigm/physics/rigid_body/rigid_body.cpp.s
 
 src/systems/platformer_character_system/platformer_character_system.o: src/systems/platformer_character_system/platformer_character_system.cpp.o
 .PHONY : src/systems/platformer_character_system/platformer_character_system.o
@@ -320,23 +413,33 @@ help:
 	@echo "... clean"
 	@echo "... depend"
 	@echo "... edit_cache"
+	@echo "... install"
+	@echo "... install/local"
+	@echo "... install/strip"
+	@echo "... list_install_components"
 	@echo "... rebuild_cache"
+	@echo "... Jolt"
 	@echo "... PARADIGM_ENGINE"
 	@echo "... SDL3-static"
 	@echo "... SDL3_test"
-	@echo "... linear_algebra"
-	@echo "... internal/linear_algebra/src/linear_algebra.o"
-	@echo "... internal/linear_algebra/src/linear_algebra.i"
-	@echo "... internal/linear_algebra/src/linear_algebra.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
 	@echo "... src/systems/input_system/input_system.o"
 	@echo "... src/systems/input_system/input_system.i"
 	@echo "... src/systems/input_system/input_system.s"
-	@echo "... src/systems/physics_system/physics_system.o"
-	@echo "... src/systems/physics_system/physics_system.i"
-	@echo "... src/systems/physics_system/physics_system.s"
+	@echo "... src/systems/paradigm/physics/collision/collision.o"
+	@echo "... src/systems/paradigm/physics/collision/collision.i"
+	@echo "... src/systems/paradigm/physics/collision/collision.s"
+	@echo "... src/systems/paradigm/physics/kinematics/kinematics.o"
+	@echo "... src/systems/paradigm/physics/kinematics/kinematics.i"
+	@echo "... src/systems/paradigm/physics/kinematics/kinematics.s"
+	@echo "... src/systems/paradigm/physics/physics.o"
+	@echo "... src/systems/paradigm/physics/physics.i"
+	@echo "... src/systems/paradigm/physics/physics.s"
+	@echo "... src/systems/paradigm/physics/rigid_body/rigid_body.o"
+	@echo "... src/systems/paradigm/physics/rigid_body/rigid_body.i"
+	@echo "... src/systems/paradigm/physics/rigid_body/rigid_body.s"
 	@echo "... src/systems/platformer_character_system/platformer_character_system.o"
 	@echo "... src/systems/platformer_character_system/platformer_character_system.i"
 	@echo "... src/systems/platformer_character_system/platformer_character_system.s"
@@ -354,7 +457,7 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	$(CMAKE_COMMAND) -P /home/tyler/projects/ParadigmBlockEngine/build/CMakeFiles/VerifyGlobs.cmake
+	$(CMAKE_COMMAND) -P /home/tyler/projects/ParadigmEngine/build/CMakeFiles/VerifyGlobs.cmake
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

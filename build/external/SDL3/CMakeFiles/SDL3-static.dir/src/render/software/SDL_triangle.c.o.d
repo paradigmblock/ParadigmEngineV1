@@ -1,7 +1,7 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/render/software/SDL_triangle.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/render/software/SDL_triangle.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/render/software/SDL_triangle.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h \
  /usr/include/limits.h \
@@ -14,6 +14,6 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/render/software/SDL_triangle.c.o: \
  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/render/software/SDL_triangle.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/render/software/../../video/SDL_surface_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/render/software/../../video/SDL_blit.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/render/software/SDL_triangle.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/render/software/../../video/SDL_surface_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/render/software/../../video/SDL_blit.h

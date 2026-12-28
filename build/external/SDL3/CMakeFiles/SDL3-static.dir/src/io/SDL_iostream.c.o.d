@@ -1,7 +1,7 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/io/SDL_iostream.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/io/SDL_iostream.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/io/SDL_iostream.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
  /usr/include/unistd.h /usr/include/features.h \
  /usr/include/x86_64-linux-gnu/bits/posix_opt.h \
  /usr/include/x86_64-linux-gnu/bits/environments.h \
@@ -45,4 +45,4 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/io/SDL_iostream.c.o: \
  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/io/SDL_iostream_c.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/io/SDL_iostream_c.h

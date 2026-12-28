@@ -1,12 +1,12 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/cmake_pch.h.gch: \
- /home/tyler/projects/ParadigmBlockEngine/build/external/SDL3/CMakeFiles/SDL3-static.dir/cmake_pch.h.c \
+ /home/tyler/projects/ParadigmEngine/build/external/SDL3/CMakeFiles/SDL3-static.dir/cmake_pch.h.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/build/external/SDL3/CMakeFiles/SDL3-static.dir/cmake_pch.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/build/external/SDL3/include-config-/build_config/SDL_build_config.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_platform_defines.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/dynapi/SDL_dynapi.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/dynapi/SDL_dynapi_overrides.h \
+ /home/tyler/projects/ParadigmEngine/build/external/SDL3/CMakeFiles/SDL3-static.dir/cmake_pch.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/build/external/SDL3/include-config-/build_config/SDL_build_config.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_platform_defines.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/dynapi/SDL_dynapi.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/dynapi/SDL_dynapi_overrides.h \
  /usr/include/x86_64-linux-gnu/sys/types.h /usr/include/features.h \
  /usr/include/features-time64.h \
  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
@@ -75,67 +75,67 @@ external/SDL3/CMakeFiles/SDL3-static.dir/cmake_pch.h.gch: \
  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/float.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_stdinc.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_begin_code.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_stdinc.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_begin_code.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_close_code.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_assert.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_asyncio.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_atomic.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_audio.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_endian.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_error.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_mutex.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_thread.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_properties.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_iostream.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_bits.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_blendmode.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_camera.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_pixels.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_surface.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_rect.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_clipboard.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_cpuinfo.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_dialog.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_video.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_dlopennote.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_events.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_gamepad.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_guid.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_joystick.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_power.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_sensor.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_keyboard.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_keycode.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_scancode.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_mouse.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_pen.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_touch.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_filesystem.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_gpu.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_haptic.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_hidapi.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_hints.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_init.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_loadso.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_locale.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_log.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_messagebox.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_metal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_misc.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_platform.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_process.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_render.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_storage.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_system.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_time.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_timer.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_tray.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_version.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_oldnames.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_intrin.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_close_code.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_assert.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_asyncio.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_atomic.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_audio.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_endian.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_error.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_mutex.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_thread.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_properties.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_iostream.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_bits.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_blendmode.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_camera.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_pixels.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_surface.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_rect.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_clipboard.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_cpuinfo.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_dialog.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_video.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_dlopennote.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_events.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_gamepad.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_guid.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_joystick.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_power.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_sensor.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_keyboard.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_keycode.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_scancode.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_mouse.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_pen.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_touch.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_filesystem.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_gpu.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_haptic.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_hidapi.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_hints.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_init.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_loadso.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_locale.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_log.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_messagebox.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_metal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_misc.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_platform.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_process.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_render.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_storage.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_system.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_time.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_timer.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_tray.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_version.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_oldnames.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_intrin.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/mmintrin.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/xmmintrin.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/mm_malloc.h \
@@ -231,6 +231,6 @@ external/SDL3/CMakeFiles/SDL3-static.dir/cmake_pch.h.gch: \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/prfchwintrin.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/keylockerintrin.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/amxfp16intrin.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_main.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_utils_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_hashtable.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_main.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_utils_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_hashtable.h

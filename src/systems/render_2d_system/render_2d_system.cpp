@@ -2,7 +2,7 @@
 
 void Render2DSystem::DrawBoxes(entt::registry& registry, SDL_Renderer* renderer)
 {
-	auto view = registry.view<PhysicsSystem::TransformComponent, DrawBoxComponent>();
+/*	auto view = registry.view<PhysicsSystem::TransformComponent, DrawBoxComponent>();
 	for(auto [entity, transform, box] : view.each())
 	{
 		SDL_FRect rect
@@ -16,4 +16,5 @@ void Render2DSystem::DrawBoxes(entt::registry& registry, SDL_Renderer* renderer)
 		SDL_SetRenderDrawColor(renderer, box.color.r, box.color.g, box.color.b, box.color.a);
 		SDL_RenderFillRect(renderer, &rect);
 	}
+*/
 }

@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = -DHAVE_LIBUNWIND_H
 
-C_INCLUDES = -I/home/tyler/projects/ParadigmBlockEngine/build/external/SDL3/include-revision -I/home/tyler/projects/ParadigmBlockEngine/external/SDL3/include
+C_INCLUDES = -I/home/tyler/projects/ParadigmEngine/build/external/SDL3/include-revision -I/home/tyler/projects/ParadigmEngine/external/SDL3/include
 
 C_FLAGS = -Wall -Wundef -Wfloat-conversion -fno-strict-aliasing -Wshadow -Wno-unused-local-typedefs -Wimplicit-fallthrough -fdiagnostics-color=always
 

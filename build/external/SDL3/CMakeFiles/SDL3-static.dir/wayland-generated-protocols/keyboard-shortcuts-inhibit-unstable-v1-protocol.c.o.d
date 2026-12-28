@@ -1,5 +1,5 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/wayland-generated-protocols/keyboard-shortcuts-inhibit-unstable-v1-protocol.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/build/external/SDL3/wayland-generated-protocols/keyboard-shortcuts-inhibit-unstable-v1-protocol.c \
+ /home/tyler/projects/ParadigmEngine/build/external/SDL3/wayland-generated-protocols/keyboard-shortcuts-inhibit-unstable-v1-protocol.c \
  /usr/include/stdc-predef.h /usr/include/stdlib.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
  /usr/include/wayland-util.h /usr/include/math.h \

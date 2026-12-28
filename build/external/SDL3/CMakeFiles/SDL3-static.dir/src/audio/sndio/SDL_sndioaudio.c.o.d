@@ -1,7 +1,7 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/audio/sndio/SDL_sndioaudio.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/audio/sndio/SDL_sndioaudio.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/audio/sndio/SDL_sndioaudio.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
  /usr/include/stdio.h /usr/include/signal.h /usr/include/features.h \
  /usr/include/x86_64-linux-gnu/bits/types.h \
  /usr/include/x86_64-linux-gnu/bits/signum-generic.h \
@@ -40,6 +40,6 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/audio/sndio/SDL_sndioaudio.c.o: \
  /usr/include/x86_64-linux-gnu/bits/signal_ext.h /usr/include/poll.h \
  /usr/include/x86_64-linux-gnu/sys/poll.h \
  /usr/include/x86_64-linux-gnu/bits/poll.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/audio/sndio/../SDL_sysaudio.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/audio/sndio/SDL_sndioaudio.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/audio/sndio/../SDL_sysaudio.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/audio/sndio/SDL_sndioaudio.h \
  /usr/include/sndio.h /usr/include/x86_64-linux-gnu/sys/types.h

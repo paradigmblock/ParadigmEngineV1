@@ -1,7 +1,7 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/thread/pthread/SDL_syscond.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/SDL_syscond.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/SDL_syscond.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
  /usr/include/x86_64-linux-gnu/sys/time.h /usr/include/features.h \
  /usr/include/x86_64-linux-gnu/bits/types.h \
  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
@@ -39,4 +39,4 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/thread/pthread/SDL_syscond.c.o: \
  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/SDL_sysmutex_c.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/SDL_sysmutex_c.h

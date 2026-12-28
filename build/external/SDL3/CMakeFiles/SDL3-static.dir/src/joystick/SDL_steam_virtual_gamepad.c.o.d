@@ -1,10 +1,10 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/joystick/SDL_steam_virtual_gamepad.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/SDL_steam_virtual_gamepad.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/SDL_steam_virtual_gamepad.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/SDL_joystick_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/SDL_steam_virtual_gamepad.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/../core/unix/SDL_appid.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/SDL_joystick_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/SDL_steam_virtual_gamepad.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/../core/unix/SDL_appid.h \
  /usr/include/x86_64-linux-gnu/sys/types.h \
  /usr/include/x86_64-linux-gnu/sys/stat.h /usr/include/features.h \
  /usr/include/x86_64-linux-gnu/bits/types.h \

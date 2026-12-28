@@ -1,7 +1,7 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/thread/pthread/SDL_systhread.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/SDL_systhread.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/SDL_systhread.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
  /usr/include/pthread.h /usr/include/features.h /usr/include/sched.h \
  /usr/include/x86_64-linux-gnu/bits/types.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
@@ -69,7 +69,7 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/thread/pthread/SDL_systhread.c.o: \
  /usr/include/x86_64-linux-gnu/asm/unistd.h \
  /usr/include/x86_64-linux-gnu/asm/unistd_64.h \
  /usr/include/x86_64-linux-gnu/bits/syscall.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/../../core/linux/SDL_dbus.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/../../core/linux/SDL_dbus.h \
  /usr/include/dbus-1.0/dbus/dbus.h \
  /usr/lib/x86_64-linux-gnu/dbus-1.0/include/dbus/dbus-arch-deps.h \
  /usr/include/dbus-1.0/dbus/dbus-macros.h \
@@ -89,14 +89,14 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/thread/pthread/SDL_systhread.c.o: \
  /usr/include/dbus-1.0/dbus/dbus-signature.h \
  /usr/include/dbus-1.0/dbus/dbus-syntax.h \
  /usr/include/dbus-1.0/dbus/dbus-threads.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/../../core/linux/../../SDL_list.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/../../core/linux/../../SDL_menu.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/../../core/linux/../.././SDL_list.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/../../core/linux/../../SDL_list.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/../../core/linux/../../SDL_menu.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/../../core/linux/../.././SDL_list.h \
  /usr/include/dlfcn.h /usr/include/x86_64-linux-gnu/bits/dlfcn.h \
  /usr/include/x86_64-linux-gnu/bits/dl_find_object.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/../SDL_thread_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/../pthread/SDL_systhread_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/../../SDL_error_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/../../SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/../SDL_systhread.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/thread/pthread/../SDL_thread_c.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/../SDL_thread_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/../pthread/SDL_systhread_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/../../SDL_error_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/../../SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/../SDL_systhread.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/thread/pthread/../SDL_thread_c.h

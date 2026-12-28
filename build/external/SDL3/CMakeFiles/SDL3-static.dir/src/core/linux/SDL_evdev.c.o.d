@@ -1,9 +1,9 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/core/linux/SDL_evdev.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_evdev.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_evdev.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_evdev.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/SDL_evdev_kbd.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_evdev.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/SDL_evdev_kbd.h \
  /usr/include/errno.h /usr/include/features.h \
  /usr/include/x86_64-linux-gnu/bits/errno.h /usr/include/linux/errno.h \
  /usr/include/x86_64-linux-gnu/asm/errno.h \
@@ -53,29 +53,29 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/core/linux/SDL_evdev.c.o: \
  /usr/include/x86_64-linux-gnu/sys/select.h \
  /usr/include/x86_64-linux-gnu/sys/types.h \
  /usr/include/linux/input-event-codes.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/SDL_events_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/../video/SDL_sysvideo.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_vulkan.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_stdinc.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_error.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_video.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_begin_code.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_close_code.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/../video/SDL_surface_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/../video/SDL_blit.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/SDL_clipboardevents_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/SDL_displayevents_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/SDL_dropevents_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/SDL_keyboard_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/SDL_keymap_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/SDL_mouse_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/SDL_touch_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/SDL_pen_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/../SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/SDL_windowevents_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../events/SDL_scancode_tables_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../core/linux/SDL_evdev_capabilities.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/core/linux/../../core/linux/SDL_udev.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/SDL_events_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/../video/SDL_sysvideo.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_vulkan.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_stdinc.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_error.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_video.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_begin_code.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_close_code.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/../video/SDL_surface_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/../video/SDL_blit.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/SDL_clipboardevents_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/SDL_displayevents_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/SDL_dropevents_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/SDL_keyboard_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/SDL_keymap_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/SDL_mouse_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/SDL_touch_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/SDL_pen_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/../SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/SDL_windowevents_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../events/SDL_scancode_tables_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../core/linux/SDL_evdev_capabilities.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/core/linux/../../core/linux/SDL_udev.h \
  /usr/include/libudev.h /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
  /usr/include/x86_64-linux-gnu/sys/sysmacros.h \
  /usr/include/x86_64-linux-gnu/bits/sysmacros.h

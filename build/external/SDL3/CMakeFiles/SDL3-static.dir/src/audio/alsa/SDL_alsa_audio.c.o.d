@@ -1,9 +1,9 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/audio/alsa/SDL_alsa_audio.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/audio/alsa/SDL_alsa_audio.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/audio/alsa/SDL_alsa_audio.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/audio/alsa/../SDL_sysaudio.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/audio/alsa/SDL_alsa_audio.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/audio/alsa/../SDL_sysaudio.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/audio/alsa/SDL_alsa_audio.h \
  /usr/include/alsa/asoundlib.h /usr/include/unistd.h \
  /usr/include/features.h /usr/include/x86_64-linux-gnu/bits/posix_opt.h \
  /usr/include/x86_64-linux-gnu/bits/environments.h \
@@ -53,7 +53,7 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/audio/alsa/SDL_alsa_audio.c.o: \
  /usr/include/alsa/control.h /usr/include/alsa/mixer.h \
  /usr/include/alsa/seq_event.h /usr/include/alsa/seq.h \
  /usr/include/alsa/seqmid.h /usr/include/alsa/seq_midi_event.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/audio/alsa/../../core/linux/SDL_udev.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/audio/alsa/../../core/linux/SDL_udev.h \
  /usr/include/libudev.h /usr/include/x86_64-linux-gnu/sys/sysmacros.h \
  /usr/include/x86_64-linux-gnu/bits/sysmacros.h \
  /usr/include/linux/input.h /usr/include/x86_64-linux-gnu/sys/time.h \

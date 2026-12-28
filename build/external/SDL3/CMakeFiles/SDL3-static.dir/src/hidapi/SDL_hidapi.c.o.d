@@ -1,15 +1,15 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/hidapi/SDL_hidapi.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/hidapi/SDL_hidapi.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/hidapi/SDL_hidapi.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/hidapi/SDL_hidapi_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/hidapi/../joystick/usb_ids.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/hidapi/../joystick/SDL_joystick_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/hidapi/../SDL_hints_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/hidapi/../SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/hidapi/hidapi/hidapi.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/hidapi/SDL_hidapi_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/hidapi/../joystick/usb_ids.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/hidapi/../joystick/SDL_joystick_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/hidapi/../SDL_hints_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/hidapi/../SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/hidapi/hidapi/hidapi.h \
  /usr/include/wchar.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/hidapi/../core/linux/SDL_udev.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/hidapi/../core/linux/SDL_udev.h \
  /usr/include/libudev.h /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
  /usr/include/x86_64-linux-gnu/sys/sysmacros.h /usr/include/features.h \
  /usr/include/x86_64-linux-gnu/bits/types.h \
@@ -73,8 +73,8 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/hidapi/SDL_hidapi.c.o: \
  /usr/include/x86_64-linux-gnu/bits/getopt_core.h \
  /usr/include/x86_64-linux-gnu/bits/unistd_ext.h \
  /usr/include/linux/close_range.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/hidapi/SDL_hidapi_linux.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/hidapi/linux/hid.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/hidapi/SDL_hidapi_linux.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/hidapi/linux/hid.c \
  /usr/include/stdio.h /usr/include/stdlib.h /usr/include/locale.h \
  /usr/include/x86_64-linux-gnu/bits/locale.h \
  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
@@ -86,4 +86,4 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/hidapi/SDL_hidapi.c.o: \
  /usr/include/x86_64-linux-gnu/sys/utsname.h \
  /usr/include/x86_64-linux-gnu/bits/utsname.h /usr/include/linux/hidraw.h \
  /usr/include/linux/hid.h /usr/include/linux/version.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/hidapi/linux/../hidapi/hidapi.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/hidapi/linux/../hidapi/hidapi.h

@@ -1,17 +1,17 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/video/kmsdrm/SDL_kmsdrmopengles.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmopengles.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmopengles.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmvideo.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/kmsdrm/../SDL_sysvideo.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_vulkan.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_stdinc.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_error.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_video.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_begin_code.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_close_code.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/kmsdrm/../SDL_surface_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/kmsdrm/../SDL_blit.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmvideo.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/kmsdrm/../SDL_sysvideo.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_vulkan.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_stdinc.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_error.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_video.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_begin_code.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_close_code.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/kmsdrm/../SDL_surface_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/kmsdrm/../SDL_blit.h \
  /usr/include/fcntl.h /usr/include/features.h \
  /usr/include/x86_64-linux-gnu/bits/types.h \
  /usr/include/x86_64-linux-gnu/bits/fcntl.h \
@@ -49,13 +49,13 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/video/kmsdrm/SDL_kmsdrmopengles.c.o
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h /usr/include/gbm.h \
  /usr/include/EGL/egl.h /usr/include/EGL/eglplatform.h \
  /usr/include/KHR/khrplatform.h /usr/include/EGL/eglext.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmopengles.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/kmsdrm/../SDL_egl_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_egl.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/include/SDL3/SDL_platform_defines.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/kmsdrm/../SDL_sysvideo.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmdyn.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmsym.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmopengles.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/kmsdrm/../SDL_egl_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_egl.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/include/SDL3/SDL_platform_defines.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/kmsdrm/../SDL_sysvideo.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmdyn.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/video/kmsdrm/SDL_kmsdrmsym.h \
  /usr/include/errno.h /usr/include/x86_64-linux-gnu/bits/errno.h \
  /usr/include/linux/errno.h /usr/include/x86_64-linux-gnu/asm/errno.h \
  /usr/include/asm-generic/errno.h /usr/include/asm-generic/errno-base.h \

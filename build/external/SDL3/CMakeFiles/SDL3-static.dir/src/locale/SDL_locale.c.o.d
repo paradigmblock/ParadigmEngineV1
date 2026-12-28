@@ -1,5 +1,5 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/locale/SDL_locale.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/locale/SDL_locale.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/locale/SDL_locale.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/locale/SDL_syslocale.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/locale/SDL_syslocale.h

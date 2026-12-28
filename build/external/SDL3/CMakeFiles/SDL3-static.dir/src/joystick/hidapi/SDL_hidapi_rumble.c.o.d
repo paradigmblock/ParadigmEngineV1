@@ -1,13 +1,13 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/joystick/hidapi/SDL_hidapi_rumble.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/hidapi/SDL_hidapi_rumble.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/hidapi/SDL_hidapi_rumble.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/hidapi/SDL_hidapijoystick_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/hidapi/../usb_ids.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/hidapi/SDL_hidapi_rumble.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/hidapi/../../thread/SDL_systhread.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/hidapi/../../thread/SDL_thread_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/hidapi/../../thread/pthread/SDL_systhread_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/hidapi/SDL_hidapijoystick_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/hidapi/../usb_ids.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/hidapi/SDL_hidapi_rumble.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/hidapi/../../thread/SDL_systhread.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/hidapi/../../thread/SDL_thread_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/hidapi/../../thread/pthread/SDL_systhread_c.h \
  /usr/include/pthread.h /usr/include/features.h /usr/include/sched.h \
  /usr/include/x86_64-linux-gnu/bits/types.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
@@ -32,5 +32,5 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/joystick/hidapi/SDL_hidapi_rumble.c
  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/hidapi/../../thread/../SDL_error_c.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/joystick/hidapi/../../thread/../SDL_internal.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/hidapi/../../thread/../SDL_error_c.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/joystick/hidapi/../../thread/../SDL_internal.h

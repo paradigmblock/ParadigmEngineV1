@@ -1,7 +1,7 @@
 external/SDL3/CMakeFiles/SDL3-static.dir/src/process/posix/SDL_posixprocess.c.o: \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/process/posix/SDL_posixprocess.c \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/process/posix/SDL_posixprocess.c \
  /usr/include/stdc-predef.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/SDL_internal.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/SDL_internal.h \
  /usr/include/dirent.h /usr/include/features.h \
  /usr/include/x86_64-linux-gnu/bits/types.h \
  /usr/include/x86_64-linux-gnu/bits/dirent.h \
@@ -63,5 +63,5 @@ external/SDL3/CMakeFiles/SDL3-static.dir/src/process/posix/SDL_posixprocess.c.o:
  /usr/include/stdlib.h /usr/include/string.h \
  /usr/include/x86_64-linux-gnu/sys/wait.h \
  /usr/include/x86_64-linux-gnu/bits/types/idtype_t.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/process/posix/../SDL_sysprocess.h \
- /home/tyler/projects/ParadigmBlockEngine/external/SDL3/src/process/posix/../../io/SDL_iostream_c.h
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/process/posix/../SDL_sysprocess.h \
+ /home/tyler/projects/ParadigmEngine/external/SDL3/src/process/posix/../../io/SDL_iostream_c.h

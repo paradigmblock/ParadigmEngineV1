@@ -2,7 +2,7 @@
 #include <SDL3/SDL.h>
 #include <entt/entt.hpp>
 #include <glm/glm.hpp>
-#include "../physics_system/physics_system.hpp"
+//#include "../physics_system/physics_system.hpp"
 
 namespace Render2DSystem
 {

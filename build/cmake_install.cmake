@@ -1,4 +1,4 @@
-# Install script for directory: /home/tyler/projects/ParadigmBlockEngine
+# Install script for directory: /home/tyler/projects/ParadigmEngine
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -44,7 +44,12 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/home/tyler/projects/ParadigmBlockEngine/build/external/SDL3/cmake_install.cmake")
+  include("/home/tyler/projects/ParadigmEngine/build/external/SDL3/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("/home/tyler/projects/ParadigmEngine/build/external/JoltPhysics/Build/cmake_install.cmake")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -55,5 +60,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/tyler/projects/ParadigmBlockEngine/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/tyler/projects/ParadigmEngine/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
