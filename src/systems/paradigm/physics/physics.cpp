@@ -132,6 +132,30 @@ namespace paradigm::physics {
 
         // 2. Step the simulation
         constexpr int collision_steps = 1;
+
+        auto view = registry.view<core::Transform, rigid_body::RigidBody>();
+        for (auto [entity, transform, rb] : view.each()) {
+            if (rb.is_static || rb.jolt_body_id == 0xFFFFFFFF) continue;
+
+            JPH::BodyID id(rb.jolt_body_id);
+
+            if (glm::length(rb.pending_force) > 0.0f) {
+                body_interface.AddForce(
+                    id,
+                    JPH::Vec3(rb.pending_force.x, rb.pending_force.y, rb.pending_force.z)
+                );
+                rb.pending_force = glm::vec3{0.0f}; // clear after consuming
+            }
+
+            if (glm::length(rb.pending_impulse) > 0.0f) {
+                body_interface.AddImpulse(
+                    id,
+                    JPH::Vec3(rb.pending_impulse.x, rb.pending_impulse.y, rb.pending_impulse.z)
+                );
+                rb.pending_impulse = glm::vec3{0.0f}; // clear after consuming
+            }
+        }
+
         g_state->physics_system.Update(
             dt, collision_steps,
             g_state->temp_allocator.get(),
@@ -139,7 +163,7 @@ namespace paradigm::physics {
         );
 
         // 3. Sync-Out: copy Jolt positions back to EnTT Transform
-        auto view = registry.view<core::Transform, rigid_body::RigidBody>();
+        view = registry.view<core::Transform, rigid_body::RigidBody>();
         for (auto [entity, transform, rb] : view.each()) {
             if (rb.is_static || rb.jolt_body_id == 0xFFFFFFFF) continue;
 

@@ -1,0 +1,19 @@
+#include "./2d_rendering.hpp"
+
+void paradigm::2d_rendering:update(entt::registry& registry, SDL_Renderer* renderer)
+{
+        auto view = registry.view<paradigm::core::Transform, Draw>();
+	for(auto [entity, transform, draw] : view.each())
+	{
+		SDL_FRect rect
+		{
+			transform.position.x,
+			transform.position.y,
+			draw.size.x,
+			draw.size.y
+		};
+
+		SDL_SetRenderDrawColor(renderer, draw.color.r, draw.color.g, draw.color.b, draw.color.a);
+		SDL_RenderFillRect(renderer, &rect);
+	}
+}

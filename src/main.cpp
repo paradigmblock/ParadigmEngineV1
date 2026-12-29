@@ -4,15 +4,13 @@
 #include <entt/entt.hpp>
 #include <glm/glm.hpp>
 
-//#include "./systems/input_system/input_system.hpp"
-//#include "./systems/platformer_character_system/platformer_character_system.hpp"
-//#include "./systems/render_2d_system/render_2d_system.hpp"
+#include "./systems/paradigm/rendering_2d/rendering_2d.hpp"
 #include "./systems/paradigm/physics/collision/collision.hpp"
 #include "./systems/paradigm/physics/kinematics/kinematics.hpp"
 #include "./systems/paradigm/physics/rigid_body/rigid_body.hpp"
 #include "./systems/paradigm/core/core.hpp"
 #include "./systems/paradigm/physics/physics.hpp"
-
+#include "./systems/paradigm/platformer_character/platformer_character.hpp"
 
 int main(int argc, char **argv)
 {
@@ -49,30 +47,22 @@ int main(int argc, char **argv)
 
 	paradigm::physics::init();
 
-	auto box = registry.create();
+	auto player = registry.create();
 	registry.emplace<paradigm::core::Transform>(
-		box, 
+		player, 
 		glm::vec3{0.0f, 10.0f, 0.0f},     // position
 		glm::quat{1.0f, 0.0f, 0.0f, 0.0f} // rotation (identity)
 	);
-	registry.emplace<paradigm::physics::rigid_body::RigidBody>(box);
-	paradigm::physics::create_body(registry, box);
+	registry.emplace<paradigm::physics::rigid_body::RigidBody>(player);
+	paradigm::physics::create_body(registry, player);
 
-	//registry.emplace<PlatformerCharacterSystem::ControlPlatformerCharacterComponent>(
-		//player,
-		//glm::vec3{0.0f, 0.0f, 0.0f}, //wishDirection
-		//64.0f*70.0f, //movementAcceleration
-		//64.0f * 400.0f, //maxSpeed
-		//64.0f * 1000.0f, //maxAcceleration
-		//10.0f //coeffFriction
-	//);
+	registry.emplace<paradigm::platformer_character::PlatformerCharacter>(player);
 
-	//registry.emplace<Render2DSystem::DrawBoxComponent>(
-		//player,
-		//glm::vec3{32.0f, 32.0f, 0.0f},
-		//SDL_Color{255,255,255,255}
-	//);
-
+	registry.emplace<paradigm::rendering_2d::Draw>(
+		player,
+		glm::vec3{32.0f, 32.0f, 0.0f},
+		SDL_Color{255,255,255,255}
+	);
 
 	while(running) //main game loop
 	{
@@ -85,16 +75,35 @@ int main(int argc, char **argv)
 		}
 
 		Uint64 currentTime = SDL_GetTicksNS();
-		float delta_seconds = (float)(currentTime - lastTime) / (double)SDL_NS_PER_SECOND;
+		float dt = (float)(currentTime - lastTime) / (double)SDL_NS_PER_SECOND;
 		lastTime = currentTime;
 		
 		SDL_SetRenderDrawColor(renderer, 20, 20, 25, 255);
 		SDL_RenderClear(renderer);
 
-		paradigm::physics::step(registry, 1.0f / 60.0f);
 
-		auto& tf = registry.get<paradigm::core::Transform>(box);
-		std::cout << "Box Y: " << tf.position.y << '\n';
+		//TEMP INPUT
+		const bool* keys = SDL_GetKeyboardState(nullptr);
+
+		auto view = registry.view<paradigm::platformer_character::PlatformerCharacter>();
+		for (auto [entity, character] : view.each()) {
+		    character.move_x = 0.0f;
+		    if (keys[SDL_SCANCODE_A] || keys[SDL_SCANCODE_LEFT])  character.move_x -= 1.0f;
+		    if (keys[SDL_SCANCODE_D] || keys[SDL_SCANCODE_RIGHT]) character.move_x += 1.0f;
+
+		    if (keys[SDL_SCANCODE_SPACE]) {
+			character.wants_jump = true;
+		    }
+		}
+
+		paradigm::platformer_character::update(registry, dt);
+		paradigm::physics::step(registry, dt);
+
+		//DEBUG
+		paradigm::core::Transform& transform = registry.get<paradigm::core::Transform>(player);
+		SDL_Log("Position: (%6.2f, %6.2f, %6.2f)", transform.position.x, transform.position.y, transform.position.z);
+		
+		paradigm::rendering_2d::update(registry, dt);
 		
 		SDL_Delay(1000 / 60);
 
