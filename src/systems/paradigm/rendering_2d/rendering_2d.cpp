@@ -7,8 +7,8 @@ void paradigm::rendering_2d::update(entt::registry& registry, SDL_Renderer* rend
 	{
 		SDL_FRect rect
 		{
-			transform.position.x,
-			transform.position.y,
+			transform.position.x - draw.size.x * 0.5f,
+			transform.position.y - draw.size.y * 0.5f,
 			draw.size.x,
 			draw.size.y
 		};

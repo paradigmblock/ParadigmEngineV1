@@ -14,21 +14,22 @@
 
 int main(int argc, char **argv)
 {
-	if(!SDL_Init(SDL_INIT_VIDEO))
-	{
+	//=========INITIALIZE SDL3==============
+	if(!SDL_Init(SDL_INIT_VIDEO)) {
 		SDL_Log("SDL_Init failed: %s\n", SDL_GetError());
 		return 1;
 	}
-
+	
+	//=========INITIALIZE WINDOW============
 	SDL_Window *window = nullptr;
 
-	if(!(window = SDL_CreateWindow("ParadigmEngine", 800, 600, 0)))
-	{
+	if(!(window = SDL_CreateWindow("ParadigmEngine", 800, 600, 0))) {
 		SDL_Log("SDL_CreateWindow Failed %s\n", SDL_GetError());
 		SDL_Quit();
 		return 1;
 	}
 
+	//=========INITIALIZE RENDERER==========
 	SDL_Renderer* renderer = nullptr;
 
 	if(!(renderer = SDL_CreateRenderer(window, nullptr)))
@@ -43,6 +44,9 @@ int main(int argc, char **argv)
 	
 	SDL_Event event;
 
+
+	//=========ENTITY CREATION==============
+	
 	entt::registry registry;
 
 	paradigm::physics::init();
@@ -50,19 +54,51 @@ int main(int argc, char **argv)
 	auto player = registry.create();
 	registry.emplace<paradigm::core::Transform>(
 		player, 
-		glm::vec3{0.0f, 10.0f, 0.0f},     // position
+		glm::vec3{100.0f, 100.0f, 0.0f},     // position
 		glm::quat{1.0f, 0.0f, 0.0f, 0.0f} // rotation (identity)
 	);
 	registry.emplace<paradigm::physics::rigid_body::RigidBody>(player);
-	paradigm::physics::create_body(registry, player);
+	paradigm::physics::create_body(registry, player, {16.0f, 16.0f, 0.5f});
 
-	registry.emplace<paradigm::platformer_character::PlatformerCharacter>(player);
+
+	registry.emplace<paradigm::platformer_character::PlatformerCharacter>(
+		player,
+		0.0f, //move_x
+		false, //want to jump
+		200.0f, //max speed
+		1500.0f, //accel
+		1000.0f, //friction
+		300.0f, //jump_impulse
+		false //grounded
+	);
 
 	registry.emplace<paradigm::rendering_2d::Draw>(
 		player,
 		glm::vec3{32.0f, 32.0f, 0.0f},
 		SDL_Color{255,255,255,255}
 	);
+
+
+
+	const float floor_w = 800.0f;
+	const float floor_h = 40.0f;
+	entt::entity floor = registry.create();
+
+	paradigm::core::Transform& floor_transform = registry.emplace<paradigm::core::Transform>(floor);
+	floor_transform.position = {200.0f, 500.0f, 0.0f};
+
+	paradigm::physics::rigid_body::RigidBody& floor_rb = registry.emplace<paradigm::physics::rigid_body::RigidBody>(floor);
+	floor_rb.is_static = true;
+	floor_rb.friction = 0.0f;
+
+	paradigm::physics::create_body(registry, floor, {floor_w * 0.5, floor_h * 0.5, 0.5f});
+
+	registry.emplace<paradigm::rendering_2d::Draw>(
+		floor,
+		glm::vec3{floor_w, floor_h, 0.0f},
+		SDL_Color{255,255,255,255}
+	);
+
 
 	while(running) //main game loop
 	{
@@ -103,11 +139,11 @@ int main(int argc, char **argv)
 		paradigm::core::Transform& transform = registry.get<paradigm::core::Transform>(player);
 		SDL_Log("Position: (%6.2f, %6.2f, %6.2f)", transform.position.x, transform.position.y, transform.position.z);
 		
-		paradigm::rendering_2d::update(registry, dt);
-		
-		SDL_Delay(1000 / 60);
+		paradigm::rendering_2d::update(registry, renderer);
 
 		SDL_RenderPresent(renderer);
+
+		SDL_Delay(1000 / 60);
 	}
 
 	paradigm::physics::shutdown();

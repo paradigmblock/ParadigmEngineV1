@@ -87,6 +87,7 @@ namespace paradigm::physics {
             g_state->obj_vs_bp_filter,
             g_state->obj_pair_filter
         );
+        g_state->physics_system.SetGravity(JPH::Vec3(0.0f, 980.0f, 0.0f));
     }
 
     void shutdown() {
@@ -96,12 +97,12 @@ namespace paradigm::physics {
         JPH::Factory::sInstance = nullptr;
     }
 
-    void create_body(entt::registry& registry, entt::entity entity) {
+    void create_body(entt::registry& registry, entt::entity entity, const glm::vec3& half_extents) {
         auto& transform = registry.get<core::Transform>(entity);
         auto& rb        = registry.get<rigid_body::RigidBody>(entity);
 
         // Example: default 1x1x1 box (replace half-extents with your Collider component)
-        JPH::BoxShapeSettings shape_settings(JPH::Vec3(0.5f, 0.5f, 0.5f));
+        JPH::BoxShapeSettings shape_settings(JPH::Vec3(half_extents.x, half_extents.y, half_extents.z));
         auto shape_result = shape_settings.Create();
         if (shape_result.HasError()) return;
 
@@ -120,8 +121,17 @@ namespace paradigm::physics {
         settings.mFriction = rb.friction;
         settings.mRestitution = rb.restitution;
 
+        if (!rb.is_static) 
+        {
+            settings.mOverrideMassProperties = JPH::EOverrideMassProperties::CalculateInertia;
+            settings.mMassPropertiesOverride.mMass = (rb.mass > 0.0f) ? rb.mass : 1.0f;
+        }
+
         JPH::BodyInterface& body_interface = g_state->physics_system.GetBodyInterface();
-        JPH::BodyID id = body_interface.CreateAndAddBody(settings, JPH::EActivation::Activate);
+        JPH::BodyID id = body_interface.CreateAndAddBody(
+            settings, 
+            rb.is_static ? JPH::EActivation::DontActivate : JPH::EActivation::Activate
+        );
         rb.jolt_body_id = id.GetIndexAndSequenceNumber();
     }
 
@@ -166,12 +176,17 @@ namespace paradigm::physics {
         view = registry.view<core::Transform, rigid_body::RigidBody>();
         for (auto [entity, transform, rb] : view.each()) {
             if (rb.is_static || rb.jolt_body_id == 0xFFFFFFFF) continue;
+                JPH::BodyID id(rb.jolt_body_id);
 
-            JPH::BodyID id(rb.jolt_body_id);
-            JPH::RVec3 pos = body_interface.GetCenterOfMassPosition(id);
-            transform.position.x = static_cast<float>(pos.GetX());
-            transform.position.y = static_cast<float>(pos.GetY());
-            transform.position.z = static_cast<float>(pos.GetZ());
+                JPH::RVec3 pos = body_interface.GetCenterOfMassPosition(id);
+                transform.position.x = static_cast<float>(pos.GetX());
+                transform.position.y = static_cast<float>(pos.GetY());
+                transform.position.z = static_cast<float>(pos.GetZ());
+
+                JPH::Vec3 vel = body_interface.GetLinearVelocity(id);
+                rb.linear_velocity.x = vel.GetX();
+                rb.linear_velocity.y = vel.GetY();
+                rb.linear_velocity.z = vel.GetZ();
         }
     }
 
