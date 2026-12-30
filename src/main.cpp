@@ -45,23 +45,32 @@ int main(int argc, char **argv)
 	
 	SDL_Event event;
 
-
 	//=========ENTITY CREATION==============
 	
 	entt::registry registry;
 
 	paradigm::physics::init();
 
-	auto player = registry.create();
+	entt::entity player = registry.create();
 	registry.emplace<paradigm::core::Transform>(
 		player, 
 		glm::vec3{100.0f, 100.0f, 0.0f},     // position
 		glm::quat{1.0f, 0.0f, 0.0f, 0.0f} // rotation (identity)
 	);
-	registry.emplace<paradigm::physics::rigid_body::RigidBody>(player);
-	paradigm::physics::create_body(registry, player, {16.0f, 16.0f, 0.5f});
-
-
+	registry.emplace<paradigm::physics::PhysicsBody>(
+		player, //entity
+		0, //jolt handle will be set by system
+		MotionType::Dynamic,
+		10,  //friction
+		0 //restitution
+	);
+	registry.emplace<paradigm::physics::rigid_body::RigidBody>(
+		player,
+		10, //mass
+		glm::vec3{0.0f}, //linear velocity
+		glm::vec3{0.0f}, //pending_force
+		glm::vec3{0.0f}, //pending_impulse
+	);
 	registry.emplace<paradigm::platformer_character::PlatformerCharacter>(
 		player,
 		0.0f, //move_x
@@ -72,10 +81,9 @@ int main(int argc, char **argv)
 		300.0f, //jump_impulse
 		false //grounded
 	);
-
 	registry.emplace<paradigm::rendering_2d::Draw>(
 		player,
-		glm::vec3{32.0f, 32.0f, 0.0f},
+		glm::vec3{32.0f, 32.0f, 0.0f}, size
 		SDL_Color{255,255,255,255}
 	);
 
@@ -87,12 +95,13 @@ int main(int argc, char **argv)
 
 	paradigm::core::Transform& floor_transform = registry.emplace<paradigm::core::Transform>(floor);
 	floor_transform.position = {400.0f, 500.0f, 0.0f};
+	registry.emplace<paradigm::physics::PhysicsBody>(
+		floor
+	);
 
 	paradigm::physics::rigid_body::RigidBody& floor_rb = registry.emplace<paradigm::physics::rigid_body::RigidBody>(floor);
 	floor_rb.is_static = true;
 	floor_rb.friction = 0.0f;
-
-	paradigm::physics::create_body(registry, floor, {floor_w * 0.5, floor_h * 0.5, 0.5f});
 
 	registry.emplace<paradigm::rendering_2d::Draw>(
 		floor,
