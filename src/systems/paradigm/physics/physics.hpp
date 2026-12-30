@@ -17,4 +17,6 @@ namespace paradigm::physics {
     // Runs Sync-In -> Step -> Sync-Out
     void step(entt::registry& registry, float dt);
 
+    void optimize_broad_phase();
+
 }

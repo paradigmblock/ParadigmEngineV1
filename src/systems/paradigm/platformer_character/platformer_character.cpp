@@ -1,3 +1,4 @@
+///src/systems/platformer_character/platformer_character.hpp
 #include "./platformer_character.hpp"
 
 void paradigm::platformer_character::update(entt::registry& registry, float dt)
@@ -24,10 +25,9 @@ void paradigm::platformer_character::update(entt::registry& registry, float dt)
 		}
 
 		// 2. Jump (instant impulse)
-		if (character.wants_jump && character.grounded) 
+		if (character.wants_jump) 
 		{
-		    rb.pending_impulse.y += character.jump_impulse * rb.mass;
-		    character.grounded = false;
+		    rb.pending_impulse.y -= character.jump_impulse * rb.mass;
 		}
 
 		// Consume one-shot jump input

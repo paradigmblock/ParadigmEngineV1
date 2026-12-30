@@ -1,3 +1,4 @@
+//main.cpp
 #include <iostream>
 #include <SDL3/SDL.h>
 #include <SDL3/SDL_main.h>
@@ -85,7 +86,7 @@ int main(int argc, char **argv)
 	entt::entity floor = registry.create();
 
 	paradigm::core::Transform& floor_transform = registry.emplace<paradigm::core::Transform>(floor);
-	floor_transform.position = {200.0f, 500.0f, 0.0f};
+	floor_transform.position = {400.0f, 500.0f, 0.0f};
 
 	paradigm::physics::rigid_body::RigidBody& floor_rb = registry.emplace<paradigm::physics::rigid_body::RigidBody>(floor);
 	floor_rb.is_static = true;
@@ -98,6 +99,8 @@ int main(int argc, char **argv)
 		glm::vec3{floor_w, floor_h, 0.0f},
 		SDL_Color{255,255,255,255}
 	);
+
+	paradigm::physics::optimize_broad_phase();
 
 
 	while(running) //main game loop
@@ -112,6 +115,7 @@ int main(int argc, char **argv)
 
 		Uint64 currentTime = SDL_GetTicksNS();
 		float dt = (float)(currentTime - lastTime) / (double)SDL_NS_PER_SECOND;
+		if(dt > 0.05f) dt = 0.05f;
 		lastTime = currentTime;
 		
 		SDL_SetRenderDrawColor(renderer, 20, 20, 25, 255);

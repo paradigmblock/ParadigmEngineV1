@@ -125,6 +125,7 @@ namespace paradigm::physics {
         {
             settings.mOverrideMassProperties = JPH::EOverrideMassProperties::CalculateInertia;
             settings.mMassPropertiesOverride.mMass = (rb.mass > 0.0f) ? rb.mass : 1.0f;
+            settings.mMotionQuality = JPH::EMotionQuality::LinearCast;
         }
 
         JPH::BodyInterface& body_interface = g_state->physics_system.GetBodyInterface();
@@ -133,6 +134,15 @@ namespace paradigm::physics {
             rb.is_static ? JPH::EActivation::DontActivate : JPH::EActivation::Activate
         );
         rb.jolt_body_id = id.GetIndexAndSequenceNumber();
+
+        SDL_Log("Body created: id=%u valid=%d static=%d pos=(%.1f, %.1f, %.1f)",
+        id.GetIndexAndSequenceNumber(), !id.IsInvalid(), rb.is_static,
+        transform.position.x, transform.position.y, transform.position.z);
+    }
+
+    void optimize_broad_phase()
+    {
+        g_state->physics_system.OptimizeBroadPhase();
     }
 
     void step(entt::registry& registry, float dt) {
@@ -141,7 +151,7 @@ namespace paradigm::physics {
         // 1. Sync-In: push any kinematic/external changes here if needed
 
         // 2. Step the simulation
-        constexpr int collision_steps = 1;
+        constexpr int collision_steps = 2;
 
         auto view = registry.view<core::Transform, rigid_body::RigidBody>();
         for (auto [entity, transform, rb] : view.each()) {
@@ -188,6 +198,6 @@ namespace paradigm::physics {
                 rb.linear_velocity.y = vel.GetY();
                 rb.linear_velocity.z = vel.GetZ();
         }
-    }
 
+    }
 }
