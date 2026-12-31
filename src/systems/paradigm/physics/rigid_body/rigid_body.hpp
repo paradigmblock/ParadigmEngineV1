@@ -14,4 +14,9 @@ namespace paradigm::physics::rigid_body
 		glm::vec3 pending_force{0.0f};
 		glm::vec3 pending_impulse{0.0f};
 	};
+
+	void init_bodies(entt::registry& registry);
+	void sync_in(entt::registry& registry);
+	void sync_out(entt::registry& registry);
+
 }

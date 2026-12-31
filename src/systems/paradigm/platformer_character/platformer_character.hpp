@@ -12,13 +12,22 @@ namespace paradigm::platformer_character
 	{
 		float move_x = 0.0f;
 		bool wants_jump = false;
-
 		float max_speed = 8.0f;
-		float accel = 60.0f;
-		float friction = 40.0f;
-		float jump_impulse = 10.0f;
-	
+		float jump_impulse = 300.0f;
 		bool grounded = false;
+		glm::vec2 velocity{0.0f};
+	};
+	
+	struct PlatformerCharacterGround
+	{
+		float acceleration = 1500.0f;
+		float friction = 1000.0f;
+	};
+
+	struct PlatformerCharacterAir
+	{
+		float acceleration = 800.0f;
+		float friction = 150.0f;
 	};
 
 	void update(entt::registry& registry, float dt);
