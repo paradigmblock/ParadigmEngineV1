@@ -11,7 +11,6 @@ namespace paradigm::platformer_character
 {
 	void update(entt::registry& registry, float dt) 
 	{
-		const float gravity = 980.0f; // Positive Y is down
 		const float skin_width = 0.05f; // Tiny gap so we don't start embedded in the floor
 
 		//grab all entities that have transform, physics body
@@ -58,7 +57,7 @@ namespace paradigm::platformer_character
 			if (!character.grounded) 
 			{
 				//calculate velcoity due to gravity after a change in time
-				character.velocity.y += gravity * dt;
+				character.velocity.y += character.gravity * dt;
 			}
 			if (character.wants_jump && character.grounded) 
 			{

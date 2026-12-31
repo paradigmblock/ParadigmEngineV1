@@ -12,6 +12,8 @@
 #include "./systems/paradigm/core/core.hpp"
 #include "./systems/paradigm/physics/physics.hpp"
 #include "./systems/paradigm/platformer_character/platformer_character.hpp"
+#include "./systems/paradigm/camera/camera.hpp"
+#include "./systems/paradigm/rendering_3d/rendering_3d.hpp"
 
 int main(int argc, char **argv)
 {
@@ -23,15 +25,13 @@ int main(int argc, char **argv)
 	
 	//-------INITIALIZE WINDOW---------
 	SDL_Window *window = nullptr;
-	if(!(window = SDL_CreateWindow("ParadigmEngine", 800, 600, 0))) {
+	if(!(window = SDL_CreateWindow("ParadigmEngine", 1920, 1080, 0))) {
 		SDL_Log("SDL_CreateWindow Failed %s\n", SDL_GetError());
 		SDL_Quit();
 		return 1;
 	}
 
-	//-------INITIALIZE RENDERER-------
-	SDL_Renderer* renderer = nullptr;
-	if(!(renderer = SDL_CreateRenderer(window, nullptr)))
+	if(!paradigm::rendering_3d::init(window))
 	{
 		SDL_DestroyWindow(window);
 		SDL_Quit();
@@ -64,7 +64,7 @@ int main(int argc, char **argv)
 	);
 	registry.emplace<paradigm::physics::BoxCollider>(
 		player,
-		glm::vec3{16.0f, 16.0f, 0.5f}
+		glm::vec3{16.0f, 16.0f, 16.0f}
 	);
 	registry.emplace<paradigm::physics::kinematics::KinematicBody>(
 		player,
@@ -76,8 +76,9 @@ int main(int argc, char **argv)
 		0.0f, //move_x
 		false, //want to jump
 		500.0f, //max speed
-		500.0f, //jump_impulse
-		false //grounded
+		600.0f, //jump_impulse
+		false, //grounded
+		1400.0f
 	);
 	registry.emplace<paradigm::platformer_character::PlatformerCharacterGround>(
 		player,
@@ -87,14 +88,8 @@ int main(int argc, char **argv)
 	registry.emplace<paradigm::platformer_character::PlatformerCharacterAir>(
 		player,
 		2000.0f, //acceleration 
-		5000.0f //friction
+		1000.0f //friction
 	);
-	registry.emplace<paradigm::rendering_2d::Draw>(
-		player,
-		glm::vec3{32.0f, 32.0f, 0.0f}, //size
-		SDL_Color{255,255,255,255}
-	);
-
 
 	const int floors = 4;
 	glm::vec3 floor_positions[] = {
@@ -102,12 +97,6 @@ int main(int argc, char **argv)
 		glm::vec3{100.0f, 200.0f, 0.0f},
 		glm::vec3{600.0f, 400.0f, 0.0f},
 		glm::vec3{450.0f, 300.0f, 0.0f}
-	};
-	SDL_Color colors[] = {
-		{255, 255, 0, 40},
-		{0, 0, 255, 255},
-		{255, 255, 255, 255},
-		{255, 0, 0, 0}
 	};
 
 	//======================================================
@@ -117,6 +106,7 @@ int main(int argc, char **argv)
 	{
 		const float floor_w = 150.0f;
 		const float floor_h = 25.0f;
+		const float floor_depth = 25.0f;
 		entt::entity floor = registry.create();
 
 		registry.emplace<paradigm::core::Transform>(
@@ -132,20 +122,32 @@ int main(int argc, char **argv)
 		);
 		registry.emplace<paradigm::physics::BoxCollider>(
 			floor,
-			glm::vec3{floor_w * 0.5f, floor_h * 0.5f, 0.5f}
-		);
-		registry.emplace<paradigm::rendering_2d::Draw>(
-			floor,
-			glm::vec3{floor_w, floor_h, 0.0f},
-			colors[i]
+			glm::vec3{floor_w * 0.5f, floor_h * 0.5f, floor_depth * 0.5f}
 		);
 	}
 
 
+	//======================================================
+	//----------------------CAMERA--------------------------
+	//======================================================
+	entt::entity camera = registry.create();
+	registry.emplace<paradigm::core::Transform>(camera, glm::vec3{350.0f, 350.0f, 700.0f});
+	registry.emplace<paradigm::camera::Camera>(camera);
 
+	auto& cam_transform = registry.get<paradigm::core::Transform>(camera);
+	auto& cam = registry.get<paradigm::camera::Camera>(camera);
+	const auto& player_pos = registry.get<paradigm::core::Transform>(player).position;
 
+	int width, height;
+	SDL_GetWindowSize(window, &width, &height);
 
-
+	cam.projection = glm::perspective(
+		glm::radians(cam.fov),
+		static_cast<float>(width) / static_cast<float>(height),
+		cam.near_plane,
+		cam.far_plane
+	);
+	cam.projection[1][1] *= -1.0f;
 
 	paradigm::physics::rigid_body::init_bodies(registry);
 	paradigm::physics::kinematics::init_bodies(registry);
@@ -198,16 +200,18 @@ int main(int argc, char **argv)
 			accumulator -= fixed_dt;
 		}
 
-		SDL_SetRenderDrawColor(renderer, 20, 20, 25, 255);
-		SDL_RenderClear(renderer);
-			
-		paradigm::rendering_2d::update(registry, renderer);
-		SDL_RenderPresent(renderer);
+		cam.view = glm::lookAt(
+			cam_transform.position,
+			player_pos,
+			glm::vec3{0.0f, 1.0f, 0.0f}
+		);
+		paradigm::rendering_3d::update(registry, cam.view, cam.projection);
 
 		SDL_Delay(1000 / 60);
 	}
 
 	paradigm::physics::shutdown();
+	paradigm::rendering_3d::shutdown();
 	SDL_DestroyWindow(window);
 	SDL_Quit();
 	return 0;

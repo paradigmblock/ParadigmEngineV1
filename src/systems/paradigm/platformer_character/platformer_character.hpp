@@ -15,6 +15,7 @@ namespace paradigm::platformer_character
 		float max_speed = 8.0f;
 		float jump_impulse = 300.0f;
 		bool grounded = false;
+		float gravity = 980.0f;
 		glm::vec2 velocity{0.0f};
 	};
 	
