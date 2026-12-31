@@ -81,12 +81,12 @@ int main(int argc, char **argv)
 	);
 	registry.emplace<paradigm::platformer_character::PlatformerCharacterGround>(
 		player,
-		2500.0f, //acceleration
-		3500.0f //friction
+		2000.0f, //acceleration
+		25000.0f //friction
 	);
 	registry.emplace<paradigm::platformer_character::PlatformerCharacterAir>(
 		player,
-		2500.0f, //acceleration 
+		2000.0f, //acceleration 
 		5000.0f //friction
 	);
 	registry.emplace<paradigm::rendering_2d::Draw>(
