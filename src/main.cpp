@@ -14,6 +14,7 @@
 #include "./systems/paradigm/platformer_character/platformer_character.hpp"
 #include "./systems/paradigm/camera/camera.hpp"
 #include "./systems/paradigm/rendering_3d/rendering_3d.hpp"
+#include "./systems/paradigm/infantry_character/infantry_character.hpp"
 
 int main(int argc, char **argv)
 {
@@ -30,6 +31,9 @@ int main(int argc, char **argv)
 		SDL_Quit();
 		return 1;
 	}
+	
+	//set to relative mouse mode
+	SDL_SetWindowRelativeMouseMode(window, true);
 
 	if(!paradigm::rendering_3d::init(window))
 	{
@@ -53,42 +57,29 @@ int main(int argc, char **argv)
 	entt::entity player = registry.create();
 	registry.emplace<paradigm::core::Transform>(
 		player, 
-		glm::vec3{100.0f, 100.0f, 0.0f},     // position
+		glm::vec3{100.0f, 10000.0f, 0.0f},     // position
 		glm::quat{1.0f, 0.0f, 0.0f, 0.0f} // rotation (identity)
 	);
 	registry.emplace<paradigm::physics::PhysicsBody>(
 		player, //entity
 		0xFFFFFFFF, //jolt handle will be set by physics system
-		0.5f,  //friction
+		0.0f,  //friction
 		0.0f //restitution
 	);
 	registry.emplace<paradigm::physics::BoxCollider>(
 		player,
-		glm::vec3{16.0f, 16.0f, 16.0f}
+		glm::vec3{16.0f, 32.0f, 16.0f}
 	);
 	registry.emplace<paradigm::physics::kinematics::KinematicBody>(
 		player,
-		glm::vec3{100.0f, 100.0f, 0.0f},    // target_position (matches spawn)
+		glm::vec3{100.0f, 10000.0f, 0.0f},    // target_position (matches spawn)
 		glm::quat{1.0f, 0.0f, 0.0f, 0.0f}   // target_rotation
 	);
-	registry.emplace<paradigm::platformer_character::PlatformerCharacter>(
+	registry.emplace<paradigm::infantry_character::InfantryCharacter>(
 		player,
-		0.0f, //move_x
-		false, //want to jump
-		500.0f, //max speed
-		600.0f, //jump_impulse
-		false, //grounded
-		1400.0f
-	);
-	registry.emplace<paradigm::platformer_character::PlatformerCharacterGround>(
-		player,
-		2000.0f, //acceleration
-		25000.0f //friction
-	);
-	registry.emplace<paradigm::platformer_character::PlatformerCharacterAir>(
-		player,
-		2000.0f, //acceleration 
-		1000.0f //friction
+		0.0f,
+		0.0f,
+		20.0f
 	);
 
 	const int floors = 4;
@@ -100,13 +91,13 @@ int main(int argc, char **argv)
 	};
 
 	//======================================================
-	//----------------------FLOOR---------------------------
+	//----------------------FLOORS--------------------------
 	//======================================================
 	for(int i = 0; i < floors; i++)
 	{
-		const float floor_w = 150.0f;
-		const float floor_h = 25.0f;
-		const float floor_depth = 25.0f;
+		const float floor_w = 200.0f;
+		const float floor_h = 40.0f;
+		const float floor_depth = 170.0f;
 		entt::entity floor = registry.create();
 
 		registry.emplace<paradigm::core::Transform>(
@@ -115,7 +106,7 @@ int main(int argc, char **argv)
 			glm::quat{1.0f, 0.0f, 0.0f, 0.0f}
 		);
 		registry.emplace<paradigm::physics::PhysicsBody>(
-			floor,
+									  floor,
 			0xFFFFFFFF,
 			0.0f,
 			0.0f
@@ -131,23 +122,26 @@ int main(int argc, char **argv)
 	//----------------------CAMERA--------------------------
 	//======================================================
 	entt::entity camera = registry.create();
-	registry.emplace<paradigm::core::Transform>(camera, glm::vec3{350.0f, 350.0f, 700.0f});
-	registry.emplace<paradigm::camera::Camera>(camera);
+	registry.emplace<paradigm::core::Transform>(
+		camera, 
+		glm::vec3{350.0f, 350.0f, 700.0f}
+	);
+	registry.emplace<paradigm::camera::Camera>(
+		camera,
+		100.0f,
+		0.1f,
+		1000.0f
+	);
 
 	auto& cam_transform = registry.get<paradigm::core::Transform>(camera);
 	auto& cam = registry.get<paradigm::camera::Camera>(camera);
-	const auto& player_pos = registry.get<paradigm::core::Transform>(player).position;
 
-	int width, height;
-	SDL_GetWindowSize(window, &width, &height);
+	int win_w = 0, win_h = 0;
+	SDL_GetWindowSize(window, &win_w, &win_h);
+	float aspect = static_cast<float>(win_w) / static_cast<float>(win_h);
+	glm::mat4 projection = paradigm::camera::get_projection_matrix(cam, aspect);
 
-	cam.projection = glm::perspective(
-		glm::radians(cam.fov),
-		static_cast<float>(width) / static_cast<float>(height),
-		cam.near_plane,
-		cam.far_plane
-	);
-	cam.projection[1][1] *= -1.0f;
+
 
 	paradigm::physics::rigid_body::init_bodies(registry);
 	paradigm::physics::kinematics::init_bodies(registry);
@@ -156,12 +150,15 @@ int main(int argc, char **argv)
 
 	const float fixed_dt = 1.0f / 60.0f;
 	float accumulator = 0.0f;
+		
 
 	//======================================================
 	//------------------MAIN LOOP---------------------------
 	//======================================================
 	while(running) //main game loop
 	{
+		float mouse_dx = 0.0f;
+		float mouse_dy = 0.0f;
 		//-------POLL-EVENTS------//
 		while(SDL_PollEvent(&event))
 		{
@@ -169,6 +166,11 @@ int main(int argc, char **argv)
 				running = false;
 			if(event.type == SDL_EVENT_KEY_DOWN && event.key.key == SDLK_ESCAPE)
 				running = false;
+			if(event.type == SDL_EVENT_MOUSE_MOTION)
+			{
+				mouse_dx += event.motion.xrel;
+				mouse_dy -= event.motion.yrel;
+			}
 		}
 
 		Uint64 currentTime = SDL_GetTicksNS();
@@ -176,22 +178,12 @@ int main(int argc, char **argv)
 		if(dt > 0.05f) dt = 0.05f;
 		lastTime = currentTime;
 
-		const bool* keys = SDL_GetKeyboardState(nullptr);
-		auto view = registry.view<paradigm::platformer_character::PlatformerCharacter>();
-		for (auto [entity, character] : view.each()) {
-		    character.move_x = 0.0f;
-		    if (keys[SDL_SCANCODE_A] || keys[SDL_SCANCODE_LEFT])  character.move_x -= 1.0f;
-		    if (keys[SDL_SCANCODE_D] || keys[SDL_SCANCODE_RIGHT]) character.move_x += 1.0f;
-
-		    if (keys[SDL_SCANCODE_SPACE]) {
-			character.wants_jump = true;
-		    }
-		}
-
 		accumulator += dt;
 		while(accumulator >= fixed_dt)
 		{
-			paradigm::platformer_character::update(registry, fixed_dt);
+			paradigm::infantry_character::update(registry, fixed_dt, mouse_dx, mouse_dy);
+			mouse_dx = 0.0f;
+			mouse_dy = 0.0f;
 			paradigm::physics::rigid_body::sync_in(registry);
 			paradigm::physics::kinematics::sync_in(registry, fixed_dt);
 			paradigm::physics::step(fixed_dt);
@@ -200,12 +192,9 @@ int main(int argc, char **argv)
 			accumulator -= fixed_dt;
 		}
 
-		cam.view = glm::lookAt(
-			cam_transform.position,
-			player_pos,
-			glm::vec3{0.0f, 1.0f, 0.0f}
-		);
-		paradigm::rendering_3d::update(registry, cam.view, cam.projection);
+		paradigm::infantry_character::sync_camera(registry, player, camera);
+		glm::mat4 view_matrix = paradigm::camera::get_view_matrix(cam_transform.position, cam_transform.rotation);
+		paradigm::rendering_3d::update(registry, view_matrix, projection);
 
 		SDL_Delay(1000 / 60);
 	}

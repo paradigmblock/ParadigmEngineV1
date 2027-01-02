@@ -1,37 +1,28 @@
-// paradigm/camera/camera.cpp
+// camera.cpp
 #include "camera.hpp"
-#include <algorithm>
-#include <cmath>
+#include <glm/gtc/matrix_transform.hpp>
 
-namespace paradigm::camera 
+namespace paradigm::camera
 {
-	void update_vectors(Camera& cam) 
-	{
-		// Prevent flipping upside down when looking straight up/down
-		cam.pitch = std::clamp(cam.pitch, -89.0f, 89.0f);
+    glm::mat4 get_view_matrix(const glm::vec3& pos, const glm::quat& rot)
+    {
+        const glm::vec3 forward = rot * glm::vec3(0.0f, 0.0f, 1.0f);
+        const glm::vec3 up      = rot * glm::vec3(0.0f, 1.0f, 0.0f);
+        return glm::lookAtLH(pos, pos + forward, up);
+    }
 
-		float yaw_rad = glm::radians(cam.yaw);
-		float pitch_rad = glm::radians(cam.pitch);
+    glm::mat4 get_projection_matrix(const Camera& cam, float aspect_ratio)
+    {
+        return glm::perspectiveLH_ZO(
+            glm::radians(cam.fov_deg),
+            aspect_ratio,
+            cam.near_plane,
+            cam.far_plane
+        );
+    }
 
-		glm::vec3 dir;
-		dir.x = std::cos(yaw_rad) * std::cos(pitch_rad);
-		dir.y = std::sin(pitch_rad);
-		dir.z = std::sin(yaw_rad) * std::cos(pitch_rad);
-
-		cam.forward = glm::normalize(dir);
-		const glm::vec3 world_up{0.0f, 1.0f, 0.0f};
-		cam.right = glm::normalize(glm::cross(cam.forward, world_up));
-		cam.up = glm::normalize(glm::cross(cam.right, cam.forward));
-	}
-
-	void update_matrices(Camera& cam, const glm::vec3& position, float aspect_ratio) 
-	{
-		cam.view = glm::lookAt(position, position + cam.forward, cam.up);
-		cam.projection = glm::perspective(
-			glm::radians(cam.fov),
-			aspect_ratio,
-			cam.near_plane,
-			cam.far_plane
-		);
-	}
+    glm::mat4 get_view_projection(const Camera& cam, const glm::vec3& pos, const glm::quat& rot, float aspect_ratio)
+    {
+        return get_projection_matrix(cam, aspect_ratio) * get_view_matrix(pos, rot);
+    }
 }

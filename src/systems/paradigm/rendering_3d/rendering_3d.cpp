@@ -1,7 +1,7 @@
 #include "rendering_3d.hpp"
 #include "../core/core.hpp"
 #include "../physics/physics.hpp"
-#include "../platformer_character/platformer_character.hpp"
+#include "../infantry_character/infantry_character.hpp"
 
 #include <glm/gtc/matrix_transform.hpp>
 #include <glm/gtc/quaternion.hpp>
@@ -209,6 +209,11 @@ namespace paradigm::rendering_3d {
             // Draw every entity that has a Transform and a BoxCollider
             auto entities = registry.view<core::Transform, physics::BoxCollider>();
             for (auto [entity, transform, collider] : entities.each()) {
+                // Skip the first-person player's own collider box (camera sits inside it)
+                if (registry.all_of<infantry_character::InfantryCharacter>(entity)) {
+                    continue;
+                }
+
                 glm::mat4 model(1.0f);
                 model = glm::translate(model, transform.position);
                 model = model * glm::mat4_cast(transform.rotation);
@@ -216,13 +221,7 @@ namespace paradigm::rendering_3d {
 
                 UniformData ubo{};
                 ubo.mvp = vp * model;
-
-                // Bright orange for the player, cool grey for floors
-                if (registry.all_of<platformer_character::PlatformerCharacter>(entity)) {
-                    ubo.color = { 0.95f, 0.45f, 0.15f, 1.0f };
-                } else {
-                    ubo.color = { 0.55f, 0.60f, 0.70f, 1.0f };
-                }
+                ubo.color = { 0.55f, 0.60f, 0.70f, 1.0f };
 
                 SDL_PushGPUVertexUniformData(cmdbuf, 0, &ubo, sizeof(ubo));
                 SDL_DrawGPUIndexedPrimitives(pass, 36, 1, 0, 0, 0);

@@ -1,30 +1,19 @@
-// paradigm/camera/camera.hpp
+// camera.hpp
 #pragma once
 #include <glm/glm.hpp>
-#include <glm/gtc/matrix_transform.hpp>
+#include <glm/gtc/quaternion.hpp>
+#include <entt/entt.hpp>
 
-namespace paradigm::camera 
+namespace paradigm::camera
 {
-    struct Camera 
+    struct Camera
     {
-        float fov = 60.0f;         // vertical field of view in degrees
+        float fov_deg    = 90.0f;
         float near_plane = 0.1f;
-        float far_plane = 1000.0f;
-
-        // Euler angles in degrees (for FPS / third-person look)
-        float yaw = -90.0f;        // -90 points down -Z (standard OpenGL/Jolt forward)
-        float pitch = 0.0f;
-
-        // Cached basis vectors (updated from yaw/pitch)
-        glm::vec3 forward{0.0f, 0.0f, -1.0f};
-        glm::vec3 right{1.0f, 0.0f, 0.0f};
-        glm::vec3 up{0.0f, 1.0f, 0.0f};
-
-        // Matrices passed to your renderer each frame
-        glm::mat4 view{1.0f};
-        glm::mat4 projection{1.0f};
+        float far_plane  = 100.0f;
     };
 
-    void update_vectors(Camera& cam);
-    void update_matrices(Camera& cam, const glm::vec3& position, float aspect_ratio);
+    glm::mat4 get_view_matrix(const glm::vec3& pos, const glm::quat& rot);
+    glm::mat4 get_projection_matrix(const Camera& cam, float aspect_ratio);
+    glm::mat4 get_view_projection(const Camera& cam, const glm::vec3& pos, const glm::quat& rot, float aspect_ratio);
 }
